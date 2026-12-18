@@ -1,0 +1,2276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>teresina_geo_pracas_parques.kml</name>
+	<StyleMap id="icon-1587-817717">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1587-817717-normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1587-817717-highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1587-817717-highlight">
+		<IconStyle>
+			<color>ff177781</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+		</LabelStyle>
+	</Style>
+	<Style id="icon-1587-817717-normal">
+		<IconStyle>
+			<color>ff177781</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0</scale>
+		</LabelStyle>
+	</Style>
+	<StyleMap id="icon-1720-0F9D58">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1720-0F9D58-normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1720-0F9D58-highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1720-0F9D58-highlight">
+		<IconStyle>
+			<color>ff589d0f</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+		</LabelStyle>
+	</Style>
+	<StyleMap id="icon-1720-0F9D58-nodesc">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1720-0F9D58-nodesc-normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1720-0F9D58-nodesc-highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1720-0F9D58-nodesc-highlight">
+		<IconStyle>
+			<color>ff589d0f</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1720-0F9D58-nodesc-normal">
+		<IconStyle>
+			<color>ff589d0f</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1720-0F9D58-normal">
+		<IconStyle>
+			<color>ff589d0f</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0</scale>
+		</LabelStyle>
+	</Style>
+	<StyleMap id="icon-1720-7CB342">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1720-7CB342-normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1720-7CB342-highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1720-7CB342-highlight">
+		<IconStyle>
+			<color>ff42b37c</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+		</LabelStyle>
+	</Style>
+	<StyleMap id="icon-1720-7CB342-nodesc">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1720-7CB342-nodesc-normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1720-7CB342-nodesc-highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1720-7CB342-nodesc-highlight">
+		<IconStyle>
+			<color>ff42b37c</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1720-7CB342-nodesc-normal">
+		<IconStyle>
+			<color>ff42b37c</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0</scale>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1720-7CB342-normal">
+		<IconStyle>
+			<color>ff42b37c</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0</scale>
+		</LabelStyle>
+	</Style>
+	<StyleMap id="icon-1720-AFB42B">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1720-AFB42B-normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1720-AFB42B-highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1720-AFB42B-highlight">
+		<IconStyle>
+			<color>ff2bb4af</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+		</LabelStyle>
+	</Style>
+	<Style id="icon-1720-AFB42B-normal">
+		<IconStyle>
+			<color>ff2bb4af</color>
+			<Icon>
+				<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+			</Icon>
+		</IconStyle>
+		<LabelStyle>
+			<scale>0</scale>
+		</LabelStyle>
+	</Style>
+	<Folder>
+		<name>Praças e Parques Ambientais</name>
+		<Placemark>
+			<name>Jardim Botânico de Teresina</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.809938,-5.034229,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Amb. Curva São Paulo</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.730258,-5.111788,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Amb. da Cidade</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.810225,-5.056393,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Amb. da Macaúba</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.801937,-5.10628,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Amb. do Acarape</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.833853,-5.071799,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Amb. Lagoas do Norte</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.834785,-5.065893,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Amb. Marina</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.754167,-5.068086,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Amb. Nossa Senhora do Livramento</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.784995,-5.052992,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Amb. São João</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.799846,-5.13206,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental Vale do Gavião</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.735158,-5.031708,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental Beira Rio</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.796435,-5.078871,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental da Prainha</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.814736,-5.111551,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental Encontro dos Rios</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.838959,-5.035334,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental Florestal Fossil I</name>
+			<description>Criado pelo Decreto nº 2.195, de 08 de janeiro de 1993. Está localizado no leito do rio Poti, em uma área de 13 hectares, próximo ao Parque Potycabana. É uma área de grande importância para pesquisadores devido as grandes descobertas de afloramento de troncos fossilizados datados aproximadamente de 250 milhões de anos.</description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.783788,-5.087647,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental Florestal Fossil II</name>
+			<styleUrl>#icon-1720-0F9D58-nodesc</styleUrl>
+			<Point>
+				<coordinates>-42.788148,-5.089844,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental Matias Matos</name>
+			<description>Parque Ambiental Matias Augusto de Oliveira Matos</description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.815772,-5.026235,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental Mini Horto da Samambaia</name>
+			<styleUrl>#icon-1720-0F9D58-nodesc</styleUrl>
+			<Point>
+				<coordinates>-42.784577,-5.082531,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental Nova Brasília</name>
+			<styleUrl>#icon-1720-0F9D58-nodesc</styleUrl>
+			<Point>
+				<coordinates>-42.828159,-5.054025,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental Poty I</name>
+			<description><![CDATA[Criado através do Decreto nº 2.642 de 24 de Maio de 1994. Com 2.700 metros de extensão, o Parque está situado às margens do Rio Poti, Avenida Marechal Castelo Branco, entre as pontes Jucelino Kubitschek e a ponte Estaiada Isidoro França . É um espaço de visitação pública com quadras poliesportiva, Academia Popular, passeios para prática de cooper, um Monumento em homenagem ao motorista Gregório,(motorista brutalmente assassinado na beira do rio), local de peregrinação de muitos devotos, bem como as sedes do Conselho Municipal do Meio Ambiente, da Associação Brasileira de Engenharia Sanitária, Câmara Municipal de Teresina, Associação Industrial do Piauí, Assembleia Legislativa.<br> <br>Foram identificados num raio de 300 metros, 119 indivíduos e um não identificados, totalizando 120 indivíduos arbóreos, distribuídos em 29 espécies.<br><br>Fonte: propi.ifto.edu.br/ocs/index.Php/connnepi/vii/paper/viewfile/2226/1504]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.797167,-5.081047,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental Raul Lopes</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.801455,-5.071028,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental São Pedro</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.829221,-5.034585,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Ambiental  Caneleiro I</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.783489,-5.053739,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Estação Cidadania</name>
+			<description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6naVzavGZ0xm_CxxB_J4qlxAvs27m7XjaK5VHZoWKj6g7TJHNIcE1_val7mF5fS9Y7KN_ke_H8-h56yZQhr6WXVB0GLsWyKPyBKVkvDu2R61Cgz24iaAZVg5MQLr2blY5wp4BhMJ6ZCAqsb5fk_W6CZ-kHv1jQyoUfpxGG8mgc3z_dz0fDsra8lY2iw9CclsdZX6mXbhKzTgJp22tuTIN8cM-yBI29QO5abQicBJ5EsSWDUF6F6vzKAPBK1VMCzj2eZjonUi2Z1mrC_zAG4ymWCt2y8GYlmZRV_rnK_SnWwzyuTUZZ-GXqLa23UJeAFrank5JFU9z4z4s18D3MIuoDzJeKO19McEug9zo3ppzg1yr6KWcWrAdlWfxdCe8G0EzADebyS2BNUlpZmBwl9z-lTy5CEdLDhUi3-FYkRRplk2iCnmcrbwgandJt1VZ1J_7icGH2sX1rnapGTtP3IIBlxg-5GEgg45T2TDRlGvN_-MGTaFMIAGAhYy9WNFrHQcZO7LHkSGbqG1SIbCngLE29WAiyBIKwq5Gjk3AFfTBlUa-EU76dSAysWoHXQwKuWacn3gNA78a2W3KYWjW6zFVl4EVTKN9d4iRwiJ_OkCaZcRChWknpTmjR_CjUvYaF0g9MA_aWFh28wqvwAZ6z2NWQTrvPzY-9f-URbUSidUr0jYho_uHxjI54FL9Z_Z-ZkmVPtvhNC3MjcjIE6B22XdY-jn0V9q_M8jaqW-Nz25GxwtVjpP2-t44lzOmqDxWbv1WV9Vuqg0jwJbUiHwf7crTc6IxrHum3jXzIbHYamkClGPe2iJfGNqYX-_k4QATjw5XLFxloRSLvKTQsj1NHrBUWcQpyyozxAoc55QUEzdAo2wSLfhT6w6aGVrAVUWlBohUyICDa9WsVGhAHPhJVl3TuHC1QD4O_w0E5ZMvoMMctqj-9KkGln_ygOOXs55j7AaUheBkrvE7BToIS9FFyBP4NuKjUIzlqVaQHfDNBvMCOpl-5s5iLjvKl33z4Ajd718CzHw" height="200" width="auto" /><br><br>- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:<br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v59OBgrhkVlQq_SR6PopsqxFrMZd-ykNiI8LWFK0OBpvy9wpQwSbw8rfvYA193ccYBKvyyhogLgLtKT6Y7yTV1q6i4aE0rkV6VQXFzQwK54vITwUGyAH4NzxmGfwvYZf7oFf4gLGHXF33581Yf1lAuavboRdevQD85Zp5fAh_9oUP74qj4mKNl84sMrjHg5ByAKAvZKBXdUCtzKzKjF4fia_gYwQJJTxuQu5OUmpnb5L6P0TH0bQafdh4G79mVWt5kjsBE45hwDrmMSjxQQ9pRs6N2QdrVGD-oOEopNbsk6difk9B-suIN9LQSp3NK2nouclEQqt2Gc9z1n0hhxkTZbFQ51jev8gplYBBtmuWdnSG1ASvrAeGJNUH7x8iXEXGgjgyfF487Kj8bmUz3y8qRJn-jxvKkChyq71rXC6nXFW3e29bhv3vwMldnQ6Yx7jTpS3WBXpR0hYVE8XxTPDt4Eq2BbWSKdSSo6-jqM0HNtJWZZxeq1dD4MeYYlW03GDWjYhB_Sln6hERKkZ_iDAhFM7LW-5Uq0YggmACGrztXWHJUrBGhTr_nVenX6FqdPHSmsuR4dgZrLS_clLTqWd0c09-YAQpa-D9yklgBMQhF3L9TjIA3jCG1QP77OzXN-mF8odz9cDSq5GHNm3RAy9KrdgOeoXUoPQV7-IihugRlFHZ-prcZjlXxWMX6QDYyV6DN13uwkp4sCu97_KQncKL9tNyADEMCx0f3OVIrZ7yBWwSeZFoW58_T4qHQdyfnzLoSeRboNe8v3iXuEW0-7tm_8L1f6_PWVItPeuOPFYuYtjit3cz1tUpqLGQgGp4N7sJSaSuwsdOdoYHywB-5r_aLEz5PGv_RPbCxMD5N8X_fSEhu7fshdqtrAZjdeArvrBqqyOOId88Hp6RqR07myRehhiNSx616fRArg3yOT6x038Fu6tcPmaclwHOyuCKX6P1bwc0bxqEwCx4G-4utQlHTfxT-_ZyaeSJwp-Fc-ALwZIO5j5qInI9unrEiU6UwubB612A" height="200" width="auto" /><br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v5H_Q4vCY970yuV7hxPyERSsmb0HWD0uexmsymheVjKf8zEwxVrmDSub-SRzNqgUG1JI3QzQFyqxCRFWT2l4AsOEArlabh_FdqNZz6cVfpHIJ35WpNbj7R3xvTI6KGypej6kznENxQyWcV99Le8Jr3GEW8dv5UJ8GaJwrvGayRJVbHNJ-aJ-GouRpKzNLTl1VYH3pZwrdpWc35KMgjhBEb1pTR8lItTUSq56YldcABsL6VqgNPj9fupQ8pKFj29MEqSWoPZzLJT7NiYC1eRnsrPuRPE8EQSeWkSglgDTlMhRQBt6z5aScAnvLayivg5i8fyqLLK0szJfR9aKxZcpnz7SoX9DWGan9LXaIqxxmL1zsELb_H5F4UMlDUQo3hba5Hij3KNMy3m2f7MPjIGtu-Ck9T6dJpvJkaIExB53B8j5OF8T498UzhFMr5lygllo8PO4lodrLVj3og2WIoGpSIEJM5gs6kEVeCNrbWNYTj5kDlFCq8g-w2zbk0xYYTonT0GnpzA87BqaaHjgiZT-Qgu4sToE1Wl8cX6vjy_2b1yhmd9M6Tei1W1iylV82V7K553Wk11CMzA3YOzgbxJ45XHpF-52NEV1gmxcveQoQbGVjQeHFFGroT_3_PxnUv1XdiuyIK2sngL_rk2yrxe7HGeddm8cErf8bSyiOQGTdXGiYgUHt7bK4Efq0pbfOF_NJGuOxZpdYs1MarUTMGh0eoBXUtOg5In8u2nqUWx1bDUAelxiewkaOXlmBCvaKvqduvRsA90LSWXfQgnQcy5uewwXC3z9Gds8kHx1EbSesMEcfh6vmONb_ryzAvRa7Uc7Bl7NyaKqL_TLPfGW9elJ5jOYSqw1iSP8wGVZRz0f_X7cwV1xtUFD133bEeIEgP5FE5LmcJbqWluhUnpYn-pYYA40nb9gltk_9Tn1ZqP7Dtgi994qmeA_Ab21J1bMI7GvhBcK93onecpChaQ15AsrKM34-ngFTi9BSPq0VwvH4jzg062OZ982FYkNLPb2qG_7orp" height="200" width="auto" /><br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v4BhxmLy4c6FOawVuICiJ55pFlcgFHNMfdHDIXp1a71LDrvotcJ5oHlZkJkbafw-zr69y3LEh8Dg3GjL_p_L7b7FvSolDm33JAYFoHVInT1uc3DRzVcdJt2vfKp_H34TJ-IrIGZo-5CqG5xle2A1HMByq0zzx0Ly7TXxu1ngmXhbcQ6Zjxb3Xv44FzbEQs9o6ouyCFe71sogVesiws6hKi3PazcUzSAtkpg5-_Y0QTCYfUuzCpnqRfBL9KCAPehmtHr9VS2FodNTvykpYVbAWHruRdWARfmqCZdB_xInHDnqf2xwQxwoTVcOqzPhxpdlhoOZJ_BGQ4aUTCqlh6cK8iKlo9Fdki6kZUPESoxuH-O1v1Yy1i1RzKf_aGZ7aP3W1CBTXYEzydVRvlZbnDWFDqn2Drr19r0M1qgK63IBuPOsP9gEiSOrfVTDQwEVRUOmQUuN9kyEelFRlr07iCfmqq3bCq_7T0R2DkN4GGgRzZVa6bHtbC6V-ZO6dx8rR2WNaIQAbyj1NGnUn3qWk5NkatbbA1dif7GhQVf2AvMg2jAg5_M0KO87WSg7MxnkFsYMEmS0woMwcAxxrM8WWjVyjuVefL6P5IelPEGZnVI2pvDNv8y07nS0gxgoG_Kzy0q-JFYIZEuSJi_UrZNRfdn7UaU__-_heDI7PQ1z0w5pWdVjNeTJ61yHfZQhIOXQDRutd15zbFzm8KxmQLwWPu6Vqtx4pV0OK2H-1JsCeposFFTzhYfY1aMLqIezUUJkcko1apFHaH_Ksd2sBa7vsbLHZfiEVtn0OPf6hkwTTyyRo6V6TV-9impMnXOnnJRDrievOJ4SFe-EOT8EDj0MGOOC9EkJ8iAd5MWbzn7ei8iDo0HBHjke9V6QSFl1nea92blLXk5PYyZgV53sE5USad6AMZArM6JXME6kwOV0sv_5OnLw6rPhsIibS7FHb5sliozXx2dpf2ODDW-l4SUXY7iQI2VXzaZvHjFet_pkgeS4X-9lmkErDCxi8CTS-Bj6b3-pE3X" height="200" width="auto" /><br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v4GCu8aerP4SOJEsnPDUoF7atRb7_0yv1yrgpcstvctGyJF3BS-rVAdTsOVOTYf6dsLrUjqNVqNY_IHLBaMBeZuglRm8gT0GC5xPSNBiSQuiShXivf8BHy9DC4xpmy0pFRk2i2KQr75TdJ4WIxwceZVy6WLLAXVRHdCO3XELBpRAd2H62aerc1PZxxobFjp8JgnHgHHP4ALYITe7KsLspOADJqaFQryD8QRECw-ZkL8xkC8-GmrzwLgzLloBJdKNROB3xPWJIzFE9ydGPJ8CUR51EGd6SRF81xZ_LjutBkAOXt05EL6im07XL1gFyrE3x25o4OO-jLZKiXAXVarXTtKyh0ZE4e0ULJZ3Lfs8CM1oop4DBEEn_BIHtJjEp5koR9Pq6g2eeBBLpN0X_Ml216CWEPbVYW70UUzQv4UiJxG7-GMhSwqlpVxMQ4M_Q-EfnCHw6Uojd3h-O60aWuAT6cPGrulagdzR11L4fzqhII19_PY2q7_NjDdql5dPLQ1NLe3LdZ2LaOfK8dNMnVVoxa4gecZb4YiUX22GebDhW-t25SyvWKHkNimFYQQIkMKbiHbBYIVO33mNFmBeaaarTCX1adYlLMwzJkaqrfEgSn2wA6a7y2br3yLkKJZXSnAcuQCS42d7wEWl4kwxfLA6xzKEOqE-4Dc2iqxu2h6PhtbrETQEVVhZEKjPcJ2sxCnzrQojRfkzuohsKDrA2y-1tHhBg_odHfWeFnGBc7SqhbjFe1Pyrg1re5o-w2c39W39d3-6XaqysFXDzApesFq8wGg2yZFCQMdD_Oevq4c8-NDPRf3IiCqzLdCml-L7obaE90bOrqN9rFdIx8OIPa80uRPQ-2MBc4XZP5ohj7Nkj3zbeFlVf4LvyZ2euvIB1aj_wh76HD5QaGeBC41lZuQhIKVlR-hiC5z2n3cshNHUCcp3jG4zTXF-KLrL5Hcv89xFJnnrFebxmHe12ehuJnFMEbiq04Bqcr0GOwwrJX2OIN9Tq79YXrv5HW27gXWp_MyMTK-YQ" height="200" width="auto" />]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://lh3.googleusercontent.com/umsh/AN6v0v6naVzavGZ0xm_CxxB_J4qlxAvs27m7XjaK5VHZoWKj6g7TJHNIcE1_val7mF5fS9Y7KN_ke_H8-h56yZQhr6WXVB0GLsWyKPyBKVkvDu2R61Cgz24iaAZVg5MQLr2blY5wp4BhMJ6ZCAqsb5fk_W6CZ-kHv1jQyoUfpxGG8mgc3z_dz0fDsra8lY2iw9CclsdZX6mXbhKzTgJp22tuTIN8cM-yBI29QO5abQicBJ5EsSWDUF6F6vzKAPBK1VMCzj2eZjonUi2Z1mrC_zAG4ymWCt2y8GYlmZRV_rnK_SnWwzyuTUZZ-GXqLa23UJeAFrank5JFU9z4z4s18D3MIuoDzJeKO19McEug9zo3ppzg1yr6KWcWrAdlWfxdCe8G0EzADebyS2BNUlpZmBwl9z-lTy5CEdLDhUi3-FYkRRplk2iCnmcrbwgandJt1VZ1J_7icGH2sX1rnapGTtP3IIBlxg-5GEgg45T2TDRlGvN_-MGTaFMIAGAhYy9WNFrHQcZO7LHkSGbqG1SIbCngLE29WAiyBIKwq5Gjk3AFfTBlUa-EU76dSAysWoHXQwKuWacn3gNA78a2W3KYWjW6zFVl4EVTKN9d4iRwiJ_OkCaZcRChWknpTmjR_CjUvYaF0g9MA_aWFh28wqvwAZ6z2NWQTrvPzY-9f-URbUSidUr0jYho_uHxjI54FL9Z_Z-ZkmVPtvhNC3MjcjIE6B22XdY-jn0V9q_M8jaqW-Nz25GxwtVjpP2-t44lzOmqDxWbv1WV9Vuqg0jwJbUiHwf7crTc6IxrHum3jXzIbHYamkClGPe2iJfGNqYX-_k4QATjw5XLFxloRSLvKTQsj1NHrBUWcQpyyozxAoc55QUEzdAo2wSLfhT6w6aGVrAVUWlBohUyICDa9WsVGhAHPhJVl3TuHC1QD4O_w0E5ZMvoMMctqj-9KkGln_ygOOXs55j7AaUheBkrvE7BToIS9FFyBP4NuKjUIzlqVaQHfDNBvMCOpl-5s5iLjvKl33z4Ajd718CzHw https://lh3.googleusercontent.com/umsh/AN6v0v59OBgrhkVlQq_SR6PopsqxFrMZd-ykNiI8LWFK0OBpvy9wpQwSbw8rfvYA193ccYBKvyyhogLgLtKT6Y7yTV1q6i4aE0rkV6VQXFzQwK54vITwUGyAH4NzxmGfwvYZf7oFf4gLGHXF33581Yf1lAuavboRdevQD85Zp5fAh_9oUP74qj4mKNl84sMrjHg5ByAKAvZKBXdUCtzKzKjF4fia_gYwQJJTxuQu5OUmpnb5L6P0TH0bQafdh4G79mVWt5kjsBE45hwDrmMSjxQQ9pRs6N2QdrVGD-oOEopNbsk6difk9B-suIN9LQSp3NK2nouclEQqt2Gc9z1n0hhxkTZbFQ51jev8gplYBBtmuWdnSG1ASvrAeGJNUH7x8iXEXGgjgyfF487Kj8bmUz3y8qRJn-jxvKkChyq71rXC6nXFW3e29bhv3vwMldnQ6Yx7jTpS3WBXpR0hYVE8XxTPDt4Eq2BbWSKdSSo6-jqM0HNtJWZZxeq1dD4MeYYlW03GDWjYhB_Sln6hERKkZ_iDAhFM7LW-5Uq0YggmACGrztXWHJUrBGhTr_nVenX6FqdPHSmsuR4dgZrLS_clLTqWd0c09-YAQpa-D9yklgBMQhF3L9TjIA3jCG1QP77OzXN-mF8odz9cDSq5GHNm3RAy9KrdgOeoXUoPQV7-IihugRlFHZ-prcZjlXxWMX6QDYyV6DN13uwkp4sCu97_KQncKL9tNyADEMCx0f3OVIrZ7yBWwSeZFoW58_T4qHQdyfnzLoSeRboNe8v3iXuEW0-7tm_8L1f6_PWVItPeuOPFYuYtjit3cz1tUpqLGQgGp4N7sJSaSuwsdOdoYHywB-5r_aLEz5PGv_RPbCxMD5N8X_fSEhu7fshdqtrAZjdeArvrBqqyOOId88Hp6RqR07myRehhiNSx616fRArg3yOT6x038Fu6tcPmaclwHOyuCKX6P1bwc0bxqEwCx4G-4utQlHTfxT-_ZyaeSJwp-Fc-ALwZIO5j5qInI9unrEiU6UwubB612A https://lh3.googleusercontent.com/umsh/AN6v0v5H_Q4vCY970yuV7hxPyERSsmb0HWD0uexmsymheVjKf8zEwxVrmDSub-SRzNqgUG1JI3QzQFyqxCRFWT2l4AsOEArlabh_FdqNZz6cVfpHIJ35WpNbj7R3xvTI6KGypej6kznENxQyWcV99Le8Jr3GEW8dv5UJ8GaJwrvGayRJVbHNJ-aJ-GouRpKzNLTl1VYH3pZwrdpWc35KMgjhBEb1pTR8lItTUSq56YldcABsL6VqgNPj9fupQ8pKFj29MEqSWoPZzLJT7NiYC1eRnsrPuRPE8EQSeWkSglgDTlMhRQBt6z5aScAnvLayivg5i8fyqLLK0szJfR9aKxZcpnz7SoX9DWGan9LXaIqxxmL1zsELb_H5F4UMlDUQo3hba5Hij3KNMy3m2f7MPjIGtu-Ck9T6dJpvJkaIExB53B8j5OF8T498UzhFMr5lygllo8PO4lodrLVj3og2WIoGpSIEJM5gs6kEVeCNrbWNYTj5kDlFCq8g-w2zbk0xYYTonT0GnpzA87BqaaHjgiZT-Qgu4sToE1Wl8cX6vjy_2b1yhmd9M6Tei1W1iylV82V7K553Wk11CMzA3YOzgbxJ45XHpF-52NEV1gmxcveQoQbGVjQeHFFGroT_3_PxnUv1XdiuyIK2sngL_rk2yrxe7HGeddm8cErf8bSyiOQGTdXGiYgUHt7bK4Efq0pbfOF_NJGuOxZpdYs1MarUTMGh0eoBXUtOg5In8u2nqUWx1bDUAelxiewkaOXlmBCvaKvqduvRsA90LSWXfQgnQcy5uewwXC3z9Gds8kHx1EbSesMEcfh6vmONb_ryzAvRa7Uc7Bl7NyaKqL_TLPfGW9elJ5jOYSqw1iSP8wGVZRz0f_X7cwV1xtUFD133bEeIEgP5FE5LmcJbqWluhUnpYn-pYYA40nb9gltk_9Tn1ZqP7Dtgi994qmeA_Ab21J1bMI7GvhBcK93onecpChaQ15AsrKM34-ngFTi9BSPq0VwvH4jzg062OZ982FYkNLPb2qG_7orp https://lh3.googleusercontent.com/umsh/AN6v0v4BhxmLy4c6FOawVuICiJ55pFlcgFHNMfdHDIXp1a71LDrvotcJ5oHlZkJkbafw-zr69y3LEh8Dg3GjL_p_L7b7FvSolDm33JAYFoHVInT1uc3DRzVcdJt2vfKp_H34TJ-IrIGZo-5CqG5xle2A1HMByq0zzx0Ly7TXxu1ngmXhbcQ6Zjxb3Xv44FzbEQs9o6ouyCFe71sogVesiws6hKi3PazcUzSAtkpg5-_Y0QTCYfUuzCpnqRfBL9KCAPehmtHr9VS2FodNTvykpYVbAWHruRdWARfmqCZdB_xInHDnqf2xwQxwoTVcOqzPhxpdlhoOZJ_BGQ4aUTCqlh6cK8iKlo9Fdki6kZUPESoxuH-O1v1Yy1i1RzKf_aGZ7aP3W1CBTXYEzydVRvlZbnDWFDqn2Drr19r0M1qgK63IBuPOsP9gEiSOrfVTDQwEVRUOmQUuN9kyEelFRlr07iCfmqq3bCq_7T0R2DkN4GGgRzZVa6bHtbC6V-ZO6dx8rR2WNaIQAbyj1NGnUn3qWk5NkatbbA1dif7GhQVf2AvMg2jAg5_M0KO87WSg7MxnkFsYMEmS0woMwcAxxrM8WWjVyjuVefL6P5IelPEGZnVI2pvDNv8y07nS0gxgoG_Kzy0q-JFYIZEuSJi_UrZNRfdn7UaU__-_heDI7PQ1z0w5pWdVjNeTJ61yHfZQhIOXQDRutd15zbFzm8KxmQLwWPu6Vqtx4pV0OK2H-1JsCeposFFTzhYfY1aMLqIezUUJkcko1apFHaH_Ksd2sBa7vsbLHZfiEVtn0OPf6hkwTTyyRo6V6TV-9impMnXOnnJRDrievOJ4SFe-EOT8EDj0MGOOC9EkJ8iAd5MWbzn7ei8iDo0HBHjke9V6QSFl1nea92blLXk5PYyZgV53sE5USad6AMZArM6JXME6kwOV0sv_5OnLw6rPhsIibS7FHb5sliozXx2dpf2ODDW-l4SUXY7iQI2VXzaZvHjFet_pkgeS4X-9lmkErDCxi8CTS-Bj6b3-pE3X https://lh3.googleusercontent.com/umsh/AN6v0v4GCu8aerP4SOJEsnPDUoF7atRb7_0yv1yrgpcstvctGyJF3BS-rVAdTsOVOTYf6dsLrUjqNVqNY_IHLBaMBeZuglRm8gT0GC5xPSNBiSQuiShXivf8BHy9DC4xpmy0pFRk2i2KQr75TdJ4WIxwceZVy6WLLAXVRHdCO3XELBpRAd2H62aerc1PZxxobFjp8JgnHgHHP4ALYITe7KsLspOADJqaFQryD8QRECw-ZkL8xkC8-GmrzwLgzLloBJdKNROB3xPWJIzFE9ydGPJ8CUR51EGd6SRF81xZ_LjutBkAOXt05EL6im07XL1gFyrE3x25o4OO-jLZKiXAXVarXTtKyh0ZE4e0ULJZ3Lfs8CM1oop4DBEEn_BIHtJjEp5koR9Pq6g2eeBBLpN0X_Ml216CWEPbVYW70UUzQv4UiJxG7-GMhSwqlpVxMQ4M_Q-EfnCHw6Uojd3h-O60aWuAT6cPGrulagdzR11L4fzqhII19_PY2q7_NjDdql5dPLQ1NLe3LdZ2LaOfK8dNMnVVoxa4gecZb4YiUX22GebDhW-t25SyvWKHkNimFYQQIkMKbiHbBYIVO33mNFmBeaaarTCX1adYlLMwzJkaqrfEgSn2wA6a7y2br3yLkKJZXSnAcuQCS42d7wEWl4kwxfLA6xzKEOqE-4Dc2iqxu2h6PhtbrETQEVVhZEKjPcJ2sxCnzrQojRfkzuohsKDrA2y-1tHhBg_odHfWeFnGBc7SqhbjFe1Pyrg1re5o-w2c39W39d3-6XaqysFXDzApesFq8wGg2yZFCQMdD_Oevq4c8-NDPRf3IiCqzLdCml-L7obaE90bOrqN9rFdIx8OIPa80uRPQ-2MBc4XZP5ohj7Nkj3zbeFlVf4LvyZ2euvIB1aj_wh76HD5QaGeBC41lZuQhIKVlR-hiC5z2n3cshNHUCcp3jG4zTXF-KLrL5Hcv89xFJnnrFebxmHe12ehuJnFMEbiq04Bqcr0GOwwrJX2OIN9Tq79YXrv5HW27gXWp_MyMTK-YQ</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>-42.803752,-5.083667,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Parque Tropical</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-0F9D58</styleUrl>
+			<Point>
+				<coordinates>-42.757746,-5.060247,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Passeio da Avenida Frei Serafim</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.800919,-5.085602,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Pracinha da Creche Tia Anita</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.812368,-5.048567,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Pracinha da Maloca</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.773767,-5.079115,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Pracinha da Rua Dirce Oliveira</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.786869,-5.055517,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Pracinha da Santa Luzia</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.803936,-5.095515,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Pracinha da Tabuleta</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.805829,-5.122902,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Pracinha do Saci I</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.798689,-5.137124,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Pracinha do Saci III</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.799597,-5.137079,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Pracinha do Sacy IV</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.802557,-5.139524,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Pracinha do Saci V</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.803467,-5.139441,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Pracinha do Sacy VI</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.804156,-5.139385,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Pracinha Estevão Alexandrino</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.797076,-5.10212,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.80943,-5.027536,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.78307,-5.160121,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.783667,-5.154913,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.778875,-5.141165,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.790092,-5.153959,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.77273,-5.088149,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.812529,-5.053305,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.759926,-5.065211,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.773055,-5.134186,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.760817,-5.069849,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.748821,-5.18813,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.834792,-4.998099,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.826871,-4.998615,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.752944,-5.186738,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Adelino Dias Pinheiro</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.76725,-5.078111,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Raimundo Nonato Veraz Cruz</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.777343,-5.141331,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça (av. Antonio P. Martins)</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.808926,-5.022501,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça - Bom Principio</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.790651,-5.153814,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça - Itaperu</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.822345,-5.046623,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça - Mocambinho</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.804187,-5.02665,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça - N. Sra Graças</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.805017,-5.102185,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça - N. Sra Graças</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.802166,-5.102842,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça 16  de Agosto</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.770955,-5.077182,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Abelar Teles</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.773938,-5.07645,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Ambiental do Lot. Alto Bonito</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.783078,-5.162107,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Ambiental do Residencial Alegria</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.751249,-5.145471,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Anita Ferraz</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.773172,-5.007655,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Antonio Malaquias</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.820685,-5.071117,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Antônio M. C. Neto</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.805544,-5.123166,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Areolino de Abreu</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.811453,-5.071191,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Arimatéia Tito</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.785819,-5.076834,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Augusto Ferro</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.816096,-5.080431,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Áurea Brandão</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.780493,-5.057272,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Bernadino Viana - 5º Distrito</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.771475,-5.088147,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Boidódromo</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.827751,-5.035431,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Bona Medeiros</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.805294,-5.136526,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Camila de Abreu</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.797342,-5.016791,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Cel. José Ribeiro – QCG</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.786271,-5.095201,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Cel.Pedro Borges</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.790586,-5.076374,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Chagas Oliveira</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.755389,-5.060846,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Chales Delano</name>
+			<styleUrl>#icon-1720-7CB342-nodesc</styleUrl>
+			<Point>
+				<coordinates>-42.802985,-5.136843,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Cidade Jardim</name>
+			<styleUrl>#icon-1720-7CB342-nodesc</styleUrl>
+			<Point>
+				<coordinates>-42.773196,-5.013993,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Cristina Leite</name>
+			<styleUrl>#icon-1720-7CB342-nodesc</styleUrl>
+			<Point>
+				<coordinates>-42.818179,-5.063047,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Alvorada</name>
+			<styleUrl>#icon-1720-7CB342-nodesc</styleUrl>
+			<Point>
+				<coordinates>-42.827303,-5.060135,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Amizade</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.796434,-5.138274,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Amizade</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.780457,-5.140245,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Ação Comunitária</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.79287,-5.143032,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Bandeira</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.817832,-5.090981,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Brita</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.765416,-5.102483,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Bíblia</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.784929,-5.150001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Bíblia</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.808391,-5.021459,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Concórdia</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.787451,-5.140091,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Da Costa e Silva</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.815172,-5.098657,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Criança</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.784498,-5.140625,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Fayeira</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.786848,-5.142425,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Feira Comunitária do Promorar</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.78737,-5.149755,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Felicidade</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.794989,-5.095586,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Ferinha</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.723099,-5.097274,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Igreja do Buenos Aires</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.804642,-5.039847,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Igreja do São Pedro</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.809866,-5.115636,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Igreja São João Batista</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.788206,-5.144476,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Igreja São João Evangelista</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.792216,-5.142526,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Independência (Bambu)</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.759838,-5.114017,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Integração</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.789678,-5.14122,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Liberdade</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.811283,-5.089911,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Paz</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.825918,-5.04718,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Polícia Federal</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.823175,-5.085706,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Polinter</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.763602,-5.107375,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Primavera I</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.809332,-5.067769,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Primavera II</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.808674,-5.067486,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Quadra</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.803968,-5.136701,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Quadra de Esportes</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.7271789,-5.1030143,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Quadra João Duca</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.749581,-5.095148,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Rua 7</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.748022,-5.100713,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Rua Benício de Melo</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.79294,-5.052276,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da rua Epifânio Carvalho</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.787997,-5.055731,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Rua Lourival Mesquita</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.842935,-4.984565,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Rua Professor Sena</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.767998,-5.07888,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Santa Sofia</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.806677,-5.028494,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Santíssima Trindade</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.812494,-5.067682,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Saudade</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.806653,-5.110626,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Saúde</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.832161,-5.06287,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da União</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.785639,-5.142117,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Vila Coronel Carlos Falcão</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.751242,-5.113715,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Vila da Guia</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.773866,-5.107464,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Vila da Paz</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.78439,-5.112809,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça da Vitória</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.789417,-5.152719,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça das Areias</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.793183,-5.160714,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça das Comunicações</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.793331,-5.109426,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça das Mangueiras</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.789419,-5.140617,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça das Palmeiras</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.832853,-5.071204,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça das Papoulas - Engº Adolfo Uchôa</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.764865,-5.071117,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça das Violetas</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.782718,-5.070703,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Demóstenes Avelino</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.810147,-5.087571,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Des. Manoel Belisário dos Santos</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.794381,-5.056207,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Dina Amaral</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.799168,-5.13717,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do 8º DP</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.755923,-5.100934,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Acarapé</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.833851,-5.071283,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Balão da Coca Cola</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.812354,-5.0472,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Balão do Cemitério São José</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.821385,-5.081207,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Cabral</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.803746,-5.079052,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Campo de Futebol</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.783521,-5.149398,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Centro de Lazer</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.794476,-5.13904,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do CIART</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.775213,-5.086882,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Conjunto São Joaquim</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.830515,-5.061677,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Conjunto Tancredo Neves</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.770556,-5.11298,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Deus Quer</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.698209,-5.118964,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Escolão</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.749767,-5.105677,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Esplanada</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.764411,-5.191886,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Estádio Wall Ferraz</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.830827,-5.039275,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Ferroviário</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.805066,-5.083223,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Gari</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.827208,-5.0691,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Girassol</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.787571,-5.082408,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Hospital da Primavera</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.812305,-5.063763,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Hospital Dirceu II</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.756296,-5.108135,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Mensageiro Burlamaqui</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.806858,-5.136219,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Mercado do Dirceu I</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.755797,-5.1,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Mercado do Dirceu II</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.761465,-5.110556,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Morada Nova</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.78825,-5.125186,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Posto de Saúde</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.736887,-5.08861,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Renascença I</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.739491,-5.10438,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça  I do Renascença II</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.743252,-5.098612,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça II do Renascença II</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.7408,-5.097706,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Sindicato</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.788786,-5.154013,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Sol</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.777666,-5.071253,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça do Triangulo</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.775796,-5.08486,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Dom Severino</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.799169,-5.092944,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça dos Correios</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.755655,-5.105663,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça dos Orixás</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.833674,-5.054927,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça e Epaço Cívico Cultural Wall Ferraz</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.795457,-5.103258,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça e Espaço Cultural</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.778578,-5.137178,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Edgard Nogueira</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.799262,-5.082451,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Edson Veras</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.776251,-5.074276,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Egídio Costa e Silva</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.810319,-5.04856,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Emb. Expedito Resende</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.778377,-5.139646,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Engenheiro Cícero Ferraz</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.794946,-5.103678,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Engº Paulo Marques</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.768903,-5.078859,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Espaço Cívico Cultural</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.755728,-5.10416,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Fernando César</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.795553,-5.140875,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Firmino Sobreira</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.82213,-5.080369,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Floriano Peixoto</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.805416,-5.084487,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Frei Heliodoro</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.786033,-5.102592,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Gentil Macedo</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.797683,-5.139985,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Geraldo Vasconcelos</name>
+			<styleUrl>#icon-1720-7CB342-nodesc</styleUrl>
+			<Point>
+				<coordinates>-42.8001,-5.063534,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Gilson Serra e Silva</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.821386,-5.041116,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Graça Leocádio</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.821422,-5.058964,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Jornalista Carlos Castelo Branco</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.760541,-5.071101,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Jornalista Paulo de Tarso</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.81313,-5.02801,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça José Eduardo Pereira</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.795958,-5.139546,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça José Levino</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.799583,-5.098638,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça João Agrícola</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.818113,-5.066358,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça João Clímaco de Almeida</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.781525,-5.022491,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça João Dantas Neto</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.759147,-5.063657,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça João Gayoso</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.821282,-5.085932,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça João Hosano</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.79853,-5.09423,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça João Luis Ferreira</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.813485,-5.089222,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça João Martins de Morais</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.788602,-5.135304,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Landri Sales</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.81706,-5.087122,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Leda Torquato</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.761917,-5.071356,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Leorne Avelino</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.793105,-5.11899,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Luiz Abreu</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.830388,-5.053743,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Madre Savina Petrilli</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.786734,-5.102717,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Maria de Lourdes Rego</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.790434,-5.114742,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Maria do Carmo Rodrigues</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.828856,-5.036749,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Marques de Paranaguá</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.812868,-5.075398,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Milton Brandão</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.799452,-5.096103,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Monte Horebe</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.734243,-5.099401,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Monumental Lagoas do Norte</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.835993,-5.066814,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Motorista Gregório</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.798507,-5.079196,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Mário Basílio</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.817149,-5.066768,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Napoleão Azevedo</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.763633,-5.079765,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça no Bairro Comprida</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.763114,-5.115869,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça no Bairro Água MIneral</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.808264,-5.049549,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça no Parque Mão Santa</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.743101,-5.054245,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça no Vale do Gavião</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.741743,-5.03025,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Nossa Senhora de Fátima</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.791796,-5.071527,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Nossa Senhora de Lourdes I</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.810106,-5.104659,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Nova</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.802129,-5.136876,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Ocílio Lago</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.792424,-5.07495,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Padre Balduino</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.762531,-5.072354,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Pantaleão Carvalho</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.751698,-5.04623,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Pedro II</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.812825,-5.091906,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Prefeito Freitas Neto</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.784652,-5.098736,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Prefeito João Mendes</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.800288,-5.137976,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Princesa Isabel</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.831631,-5.040937,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Raimundo Barbosa</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.806576,-5.095814,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Rio Branco</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.816081,-5.090083,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Rita Meneses de Lima</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.780692,-5.116222,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Sansão Santos</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.792415,-5.119543,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Santa Teresinha</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.755241,-5.049752,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Santo Antonio</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.812169,-5.037042,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Sao Pedro</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.784404,-5.14177,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Saraiva</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.813518,-5.094913,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Sen. Bernardino Viana</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.778836,-5.08636,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Sigefredo Pacheco</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.747646,-5.047566,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Simplício Mendes</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.799167,-5.121218,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça São Benedito</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.810942,-5.091055,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça São Cristóvão</name>
+			<styleUrl>#icon-1720-7CB342-nodesc</styleUrl>
+			<Point>
+				<coordinates>-42.774882,-5.081199,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça São José Operário</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.817858,-5.076479,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça São João</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.77478,-5.088588,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça São Sebastião</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.797575,-5.101625,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Teotônio Vilela</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.830879,-5.071173,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Todos os Santos</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.72139,-5.095629,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Três Corações</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.80792,-5.067669,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Vereador Humberto Coelho</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.784153,-5.111466,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Vereador Paulo Fortes</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.792789,-5.144229,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Vila Carlos Feitosa</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.836542,-5.060354,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Vitalino Bezerra</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.777268,-5.065391,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Praça Zezinho Holanda</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-7CB342</styleUrl>
+			<Point>
+				<coordinates>-42.790372,-5.0985,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Rótula do Mercado do Peixe</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-AFB42B</styleUrl>
+			<Point>
+				<coordinates>-42.76058,-5.090182,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Rótula da Av. Zequinha Freire</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-AFB42B</styleUrl>
+			<Point>
+				<coordinates>-42.748497,-5.056557,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Rótula da BR 343</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-AFB42B</styleUrl>
+			<Point>
+				<coordinates>-42.736652,-5.07435,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Rótula da Ponte Wall Ferraz</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-AFB42B</styleUrl>
+			<Point>
+				<coordinates>-42.777623,-5.093934,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Rótula da Potycabana</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-AFB42B</styleUrl>
+			<Point>
+				<coordinates>-42.793229,-5.081245,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Rótula da Universidade</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-AFB42B</styleUrl>
+			<Point>
+				<coordinates>-42.794593,-5.062444,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Rótula do Afrodite Motel</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-AFB42B</styleUrl>
+			<Point>
+				<coordinates>-42.750205,-5.082672,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Rótula do Riversade Shopping</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-AFB42B</styleUrl>
+			<Point>
+				<coordinates>-42.794228,-5.08095,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Rótula do Teresina Shopping</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-AFB42B</styleUrl>
+			<Point>
+				<coordinates>-42.793011,-5.082669,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Rótula do Tancredo Neves</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Área: metros quadrados<br>- Infraestrutura de apoio:]]></description>
+			<styleUrl>#icon-1720-AFB42B</styleUrl>
+			<Point>
+				<coordinates>-42.772164,-5.11191,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Viveiro de Mudas - Ininga</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1587-817717</styleUrl>
+			<Point>
+				<coordinates>-42.805008,-5.062323,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Viveiro de Mudas - Jardim Botânico</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1587-817717</styleUrl>
+			<Point>
+				<coordinates>-42.807704,-5.031435,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Viveiro de Mudas - Parque da Cidade</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1587-817717</styleUrl>
+			<Point>
+				<coordinates>-42.810109,-5.055468,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Viveiro de Mudas - Aterro Sanitário</name>
+			<description><![CDATA[- Órgão Responsável:<br>- Endereço: <br>- Complemento:<br>- Bairro: <br>- Perímetro: Urbano<br>- Telefone: <br>- Informações Adicionais:]]></description>
+			<styleUrl>#icon-1587-817717</styleUrl>
+			<Point>
+				<coordinates>-42.755567,-5.163149,0</coordinates>
+			</Point>
+		</Placemark>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1463"></atom:link>
+	</Folder>
+</Document>
+</kml>
