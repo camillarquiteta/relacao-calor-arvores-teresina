@@ -105,7 +105,8 @@ def frase_lista_bairros(nomes: list[str]) -> str:
 
 
 def caixa_resumo(texto_html: str) -> None:
-    st.markdown(f'<div class="resumo-box">{texto_html}</div>', unsafe_allow_html=True)
+    st.markdown(
+        f'<div class="resumo-box">{texto_html}</div>', unsafe_allow_html=True)
 
 
 def legenda_gradiente(cores_hex: list[str], esq: str, centro: str, dir_: str) -> None:
@@ -138,19 +139,25 @@ def aplicar_preset(calor: int, verde: int, acesso: int, renda: int) -> None:
 # ---------------------------------------------------------
 @st.cache_data
 def carregar_dados():
-    df = pd.read_csv(DATA_DIR / "bairros_indicadores.csv", encoding="utf-8-sig")
-    df["CD_BAIRRO"] = df["CD_BAIRRO"].astype(str).str.strip().str.replace(r"\.0$", "", regex=True)
+    df = pd.read_csv(DATA_DIR / "bairros_indicadores.csv",
+                     encoding="utf-8-sig")
+    df["CD_BAIRRO"] = df["CD_BAIRRO"].astype(
+        str).str.strip().str.replace(r"\.0$", "", regex=True)
 
     # Colunas legíveis pré-formatadas para tooltips claros em português
     df["texto_calor"] = df["anomalia_termica_c"].apply(frase_calor)
     df["texto_verde"] = df["ndvi_media"].apply(
-        lambda v: f"{classificar_verde(v)} ({fmt_br(v, 2)})" if pd.notna(v) else "sem dado"
+        lambda v: f"{classificar_verde(v)} ({fmt_br(v, 2)})" if pd.notna(
+            v) else "sem dado"
     )
-    df["texto_acesso"] = df["pct_acesso_total"].apply(lambda v: f"{fmt_br(v, 0)}% da área")
+    df["texto_acesso"] = df["pct_acesso_total"].apply(
+        lambda v: f"{fmt_br(v, 0)}% da área")
     df["texto_renda"] = df["renda_media"].apply(
-        lambda v: f"R$ {fmt_br(v, 0)}" if pd.notna(v) else "não divulgada pelo IBGE"
+        lambda v: f"R$ {fmt_br(v, 0)}" if pd.notna(
+            v) else "não divulgada pelo IBGE"
     )
-    df["texto_pop"] = df["populacao"].apply(lambda v: f"{fmt_br(v, 0)} moradores")
+    df["texto_pop"] = df["populacao"].apply(
+        lambda v: f"{fmt_br(v, 0)} moradores")
 
     with open(DATA_DIR / "bairros_indicadores.geojson", "r", encoding="utf-8") as f:
         geojson_bairros = json.load(f)
@@ -165,7 +172,8 @@ def carregar_dados():
             feat["properties"].update(lookup[cid])
 
     meta_path = DATA_DIR / "rasters_bounds.json"
-    meta_raster = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else None
+    meta_raster = json.loads(meta_path.read_text(
+        encoding="utf-8")) if meta_path.exists() else None
 
     camadas = {}
     for chave, arquivo in [
@@ -184,14 +192,17 @@ def carregar_dados():
 # Helpers de visualização
 # ---------------------------------------------------------
 def estilo_layout_mapa(fig: go.Figure, titulo_barra: str, altura: int = 500) -> go.Figure:
-    fig.update_geos(fitbounds="locations", visible=False, bgcolor="rgba(0,0,0,0)")
+    fig.update_geos(fitbounds="locations", visible=False,
+                    bgcolor="rgba(0,0,0,0)")
     fig.update_traces(marker_line_color="#475569", marker_line_width=0.45)
     fig.update_layout(
         margin={"r": 0, "t": 6, "l": 0, "b": 0},
         height=altura,
         paper_bgcolor="rgba(0,0,0,0)",
-        coloraxis_colorbar={"title": titulo_barra, "thickness": 14, "len": 0.72},
-        hoverlabel={"bgcolor": "white", "font_size": 13, "bordercolor": "#CBD2D9"},
+        coloraxis_colorbar={"title": titulo_barra,
+                            "thickness": 14, "len": 0.72},
+        hoverlabel={"bgcolor": "white",
+                    "font_size": 13, "bordercolor": "#CBD2D9"},
     )
     return fig
 
@@ -233,7 +244,8 @@ def detectar_campo_nome(geojson_obj: dict):
 
 def adicionar_camada_vetor(mapa, geojson_obj, rotulo, cor, opacidade_fill=0.45, peso=1.0):
     campo_nome = detectar_campo_nome(geojson_obj)
-    tooltip = folium.GeoJsonTooltip(fields=[campo_nome], aliases=[f"{rotulo}:"]) if campo_nome else None
+    tooltip = folium.GeoJsonTooltip(fields=[campo_nome], aliases=[
+                                    f"{rotulo}:"]) if campo_nome else None
     folium.GeoJson(
         geojson_obj,
         name=rotulo,
@@ -264,7 +276,8 @@ for chave, val_padrao in [
 
 n_parques = len(camadas["parques"]["features"]) if "parques" in camadas else 26
 n_pracas = len(camadas["pracas"]["features"]) if "pracas" in camadas else 220
-vmax_calor = float(max(abs(df["anomalia_termica_c"].min()), abs(df["anomalia_termica_c"].max())))
+vmax_calor = float(
+    max(abs(df["anomalia_termica_c"].min()), abs(df["anomalia_termica_c"].max())))
 r_ndvi_calor = float(df["ndvi_media"].corr(df["anomalia_termica_c"]))
 
 # ---------------------------------------------------------
@@ -292,17 +305,19 @@ with st.sidebar:
     )
 
 esta_filtrado = len(selecionados) > 0
-df_filtro = df[df["NM_BAIRRO"].isin(selecionados)].copy() if esta_filtrado else df.copy()
+df_filtro = df[df["NM_BAIRRO"].isin(
+    selecionados)].copy() if esta_filtrado else df.copy()
 pop_filtro = float(df_filtro["populacao"].sum())
 pct_acesso_filtro = (
-    float(df_filtro["pop_acesso_total"].sum()) / pop_filtro * 100 if pop_filtro > 0 else 0.0
+    float(df_filtro["pop_acesso_total"].sum()) /
+    pop_filtro * 100 if pop_filtro > 0 else 0.0
 )
 
 # ---------------------------------------------------------
 # Cabeçalho dinâmico
 # ---------------------------------------------------------
 if not esta_filtrado:
-    titulo_pagina = "🌳 Sombra é privilégio? Vegetação, parques e renda nos bairros de Teresina-PI"
+    titulo_pagina = "Sombra é privilégio? Uma análise de como o calor afeta os bairros de Teresina-PI"
     subtitulo_pagina = (
         "Análise dos bairros do perímetro urbano de Teresina-PI · Período de dezembro a julho (2023–2025) · "
         "População e renda do Censo IBGE 2022"
@@ -341,10 +356,12 @@ tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
 with tab1:
     qtd_acima_f = int((df_filtro["anomalia_termica_c"] >= 0.05).sum())
     if not esta_filtrado:
-        mais_quente = df.sort_values("anomalia_termica_c", ascending=False).iloc[0]
+        mais_quente = df.sort_values(
+            "anomalia_termica_c", ascending=False).iloc[0]
         mais_fresco = df.sort_values("anomalia_termica_c").iloc[0]
         pct_acima = qtd_acima_f / len(df) * 100
-        amplitude = float(mais_quente["anomalia_termica_c"] - mais_fresco["anomalia_termica_c"])
+        amplitude = float(
+            mais_quente["anomalia_termica_c"] - mais_fresco["anomalia_termica_c"])
         caixa_resumo(
             f"<b>O calor se distribui por igual?</b> Não: <b>{fmt_br(pct_acima, 0)}% dos bairros</b> ficam mais quentes que a média da cidade. "
             f"A diferença entre o bairro mais quente (<b>{html.escape(mais_quente['NM_BAIRRO'])}</b>, "
@@ -361,7 +378,8 @@ with tab1:
             f"<b>{fmt_br(row['pct_acesso_total'], 0)}%</b> da área a até 500 m de parques ou praças."
         )
     else:
-        mais_quente = df_filtro.sort_values("anomalia_termica_c", ascending=False).iloc[0]
+        mais_quente = df_filtro.sort_values(
+            "anomalia_termica_c", ascending=False).iloc[0]
         palavra_b = "bairro fica" if qtd_acima_f == 1 else "bairros ficam"
         caixa_resumo(
             f"No recorte selecionado, <b>{qtd_acima_f} {palavra_b}</b> acima da média de Teresina. "
@@ -372,14 +390,18 @@ with tab1:
     c1, c2, c3, c4 = st.columns(4)
     c1.metric("População no recorte", fmt_br(pop_filtro, 0))
     if not esta_filtrado:
-        c2.metric("Bairros acima da média", f"{qtd_acima_f} ({fmt_br(qtd_acima_f / len(df_filtro) * 100, 0)}%)")
+        c2.metric("Bairros acima da média",
+                  f"{qtd_acima_f} ({fmt_br(qtd_acima_f / len(df_filtro) * 100, 0)}%)")
     else:
-        c2.metric("Bairros acima da média", f"{qtd_acima_f} de {len(df_filtro)}")
+        c2.metric("Bairros acima da média",
+                  f"{qtd_acima_f} de {len(df_filtro)}")
     if len(df_filtro) == 1:
         v_unica = float(df_filtro["anomalia_termica_c"].iloc[0])
-        c3.metric("Diferença da média", f"{'+' if v_unica > 0 else ''}{fmt_br(v_unica, 1)} °C")
+        c3.metric("Diferença da média",
+                  f"{'+' if v_unica > 0 else ''}{fmt_br(v_unica, 1)} °C")
     else:
-        amp = float(df_filtro["anomalia_termica_c"].max() - df_filtro["anomalia_termica_c"].min())
+        amp = float(df_filtro["anomalia_termica_c"].max() -
+                    df_filtro["anomalia_termica_c"].min())
         c3.metric("Diferença quente × fresco", f"{fmt_br(amp, 1)} °C")
     c4.metric("População a até 500 m", f"{fmt_br(pct_acesso_filtro, 0)}%")
 
@@ -392,7 +414,8 @@ with tab1:
             coluna="anomalia_termica_c",
             titulo_barra="°C vs. média",
             escala_cor=ESCALA_CALOR,
-            custom_cols=["NM_BAIRRO", "texto_calor", "texto_verde", "texto_acesso"],
+            custom_cols=["NM_BAIRRO", "texto_calor",
+                         "texto_verde", "texto_acesso"],
             hover_template=(
                 "<b>%{customdata[0]}</b><br>"
                 "%{customdata[1]}<br>"
@@ -402,8 +425,10 @@ with tab1:
             range_color=[-vmax_calor, vmax_calor],
             altura=500,
         )
-        st.plotly_chart(fig_calor, width="stretch", config={"displaylogo": False})
-        st.caption("Azul indica bairros mais frescos que a média; vermelho, mais quentes.")
+        st.plotly_chart(fig_calor, width="stretch",
+                        config={"displaylogo": False})
+        st.caption(
+            "Azul indica bairros mais frescos que a média; vermelho, mais quentes.")
 
     with col_rank:
         if len(df_filtro) <= 10:
@@ -411,7 +436,8 @@ with tab1:
             tab_sel = df_filtro.sort_values("anomalia_termica_c", ascending=False)[
                 ["NM_BAIRRO", "anomalia_termica_c", "texto_verde"]
             ].copy()
-            tab_sel["texto_verde"] = df_filtro.loc[tab_sel.index, "ndvi_media"].apply(classificar_verde)
+            tab_sel["texto_verde"] = df_filtro.loc[tab_sel.index,
+                                                   "ndvi_media"].apply(classificar_verde)
             st.dataframe(
                 tab_sel,
                 hide_index=True,
@@ -424,7 +450,8 @@ with tab1:
             )
         else:
             st.subheader("6 mais quentes")
-            top_q = df_filtro.sort_values("anomalia_termica_c", ascending=False).head(6).copy()
+            top_q = df_filtro.sort_values(
+                "anomalia_termica_c", ascending=False).head(6).copy()
             st.dataframe(
                 top_q[["NM_BAIRRO", "anomalia_termica_c", "pct_acesso_total"]],
                 hide_index=True,
@@ -499,7 +526,8 @@ with tab2:
                     mode="markers",
                     name="Demais bairros",
                     marker={"size": 8, "color": COR_NEUTRA, "opacity": 0.55},
-                    customdata=df_bg[["NM_BAIRRO", "texto_calor", "texto_verde", "texto_acesso"]].values,
+                    customdata=df_bg[["NM_BAIRRO", "texto_calor",
+                                      "texto_verde", "texto_acesso"]].values,
                     hovertemplate=(
                         "<b>%{customdata[0]}</b><br>"
                         "%{customdata[1]}<br>"
@@ -508,7 +536,8 @@ with tab2:
                     ),
                 )
             )
-            tam_fg = np.clip(np.sqrt(df_fg["populacao"].fillna(0)) * 0.16, 12, 26)
+            tam_fg = np.clip(
+                np.sqrt(df_fg["populacao"].fillna(0)) * 0.16, 12, 26)
             fig_scat.add_trace(
                 go.Scatter(
                     x=df_fg["ndvi_media"],
@@ -523,7 +552,8 @@ with tab2:
                         "cmax": vmax_calor,
                         "line": {"color": COR_DESTAQUE, "width": 1.8},
                     },
-                    customdata=df_fg[["NM_BAIRRO", "texto_calor", "texto_verde", "texto_acesso"]].values,
+                    customdata=df_fg[["NM_BAIRRO", "texto_calor",
+                                      "texto_verde", "texto_acesso"]].values,
                     hovertemplate=(
                         "<b>%{customdata[0]}</b><br>"
                         "%{customdata[1]}<br>"
@@ -549,7 +579,8 @@ with tab2:
                         "line": {"color": "#FFFFFF", "width": 0.6},
                         "colorbar": {"title": "°C vs. média", "thickness": 12, "len": 0.7},
                     },
-                    customdata=df[["NM_BAIRRO", "texto_calor", "texto_verde", "texto_acesso"]].values,
+                    customdata=df[["NM_BAIRRO", "texto_calor",
+                                   "texto_verde", "texto_acesso"]].values,
                     hovertemplate=(
                         "<b>%{customdata[0]}</b><br>"
                         "%{customdata[1]}<br>"
@@ -566,10 +597,13 @@ with tab2:
             xaxis_title="Cobertura de vegetação (quanto maior, mais verde)",
             yaxis_title="Diferença de calor da média (°C)",
             showlegend=False,
-            hoverlabel={"bgcolor": "white", "font_size": 13, "bordercolor": "#CBD2D9"},
+            hoverlabel={"bgcolor": "white",
+                        "font_size": 13, "bordercolor": "#CBD2D9"},
         )
-        st.plotly_chart(fig_scat, width="stretch", config={"displaylogo": False})
-        st.caption("O tamanho de cada bolha representa a população do bairro. Passe o mouse para ler os detalhes.")
+        st.plotly_chart(fig_scat, width="stretch",
+                        config={"displaylogo": False})
+        st.caption(
+            "O tamanho de cada bolha representa a população do bairro. Passe o mouse para ler os detalhes.")
 
     with col_mancha:
         st.subheader("Manchas dentro dos bairros")
@@ -580,14 +614,19 @@ with tab2:
             opcoes_camada = ["Calor (manchas)"]
             if ndvi_png.exists():
                 opcoes_camada.append("Vegetação (manchas)")
-            escolha = st.radio("Exibir mapa de:", opcoes_camada, horizontal=True, label_visibility="collapsed")
-            mostrar_bordas = st.checkbox("Mostrar contorno dos bairros", value=True)
+            escolha = st.radio("Exibir mapa de:", opcoes_camada,
+                               horizontal=True, label_visibility="collapsed")
+            mostrar_bordas = st.checkbox(
+                "Mostrar contorno dos bairros", value=True)
 
             bounds = meta_raster["bounds_folium"]
-            centro = [(bounds[0][0] + bounds[1][0]) / 2, (bounds[0][1] + bounds[1][1]) / 2]
-            m = folium.Map(location=centro, zoom_start=12, tiles=None, prefer_canvas=True)
+            centro = [(bounds[0][0] + bounds[1][0]) / 2,
+                      (bounds[0][1] + bounds[1][1]) / 2]
+            m = folium.Map(location=centro, zoom_start=12,
+                           tiles=None, prefer_canvas=True)
             m.get_root().header.add_child(
-                folium.Element("<style>.leaflet-container { background: #eef3f7; }</style>")
+                folium.Element(
+                    "<style>.leaflet-container { background: #eef3f7; }</style>")
             )
 
             img_path = lst_png if escolha.startswith("Calor") else ndvi_png
@@ -624,14 +663,20 @@ with tab2:
             )
 
             if escolha.startswith("Calor"):
-                cores = meta_raster.get("palette_anomalia", ["#313695", "#74add1", "#fee090", "#f46d43", "#a50026"])
-                legenda_gradiente(cores, "−5 °C (mais fresco)", "Média", "+5 °C (mais quente)")
+                cores = meta_raster.get("palette_anomalia", [
+                                        "#313695", "#74add1", "#fee090", "#f46d43", "#a50026"])
+                legenda_gradiente(cores, "−5 °C (mais fresco)",
+                                  "Média", "+5 °C (mais quente)")
             else:
-                cores = meta_raster.get("palette_ndvi", ["#d73027", "#fee08b", "#66bd63", "#006837"])
-                legenda_gradiente(cores, "Pouca vegetação", "Moderada", "Muita vegetação")
-            st.caption("As faixas brancas acompanham os rios, retirados do cálculo para não distorcer a cor.")
+                cores = meta_raster.get(
+                    "palette_ndvi", ["#d73027", "#fee08b", "#66bd63", "#006837"])
+                legenda_gradiente(cores, "Pouca vegetação",
+                                  "Moderada", "Muita vegetação")
+            st.caption(
+                "As faixas brancas acompanham os rios, retirados do cálculo para não distorcer a cor.")
         else:
-            st.info("As imagens de manchas contínuas não foram encontradas em `data-processed/`.")
+            st.info(
+                "As imagens de manchas contínuas não foram encontradas em `data-processed/`.")
 
 
 # =========================================================
@@ -639,7 +684,8 @@ with tab2:
 # =========================================================
 with tab3:
     pop_sem_filtro = float(df_filtro["pop_sem_acesso_total"].sum())
-    pct_sem_filtro = (pop_sem_filtro / pop_filtro * 100) if pop_filtro > 0 else 0.0
+    pct_sem_filtro = (pop_sem_filtro / pop_filtro *
+                      100) if pop_filtro > 0 else 0.0
     sem_nenhum = int((df_filtro["pct_acesso_total"] == 0).sum())
 
     if not esta_filtrado:
@@ -660,7 +706,8 @@ with tab3:
     a1.metric("População a até 500 m", f"{fmt_br(pct_acesso_filtro, 0)}%")
     a2.metric("Moradores sem acesso próximo", fmt_br(pop_sem_filtro, 0))
     a3.metric("Parques e praças", f"{n_parques} e {n_pracas}")
-    a4.metric("Média de área atendida", f"{fmt_br(df_filtro['pct_acesso_total'].mean(), 0)}%")
+    a4.metric("Média de área atendida",
+              f"{fmt_br(df_filtro['pct_acesso_total'].mean(), 0)}%")
 
     col_am, col_ab = st.columns([1.45, 1.05])
     with col_am:
@@ -676,7 +723,8 @@ with tab3:
                 coluna="pct_acesso_total",
                 titulo_barra="Acesso (%)",
                 escala_cor=ESCALA_VERDE,
-                custom_cols=["NM_BAIRRO", "texto_acesso", "pct_acesso_parque", "pct_acesso_praca", "texto_calor"],
+                custom_cols=["NM_BAIRRO", "texto_acesso",
+                             "pct_acesso_parque", "pct_acesso_praca", "texto_calor"],
                 hover_template=(
                     "<b>%{customdata[0]}</b><br>"
                     "Acesso combinado: %{customdata[1]}<br>"
@@ -686,17 +734,21 @@ with tab3:
                 range_color=[0, 100],
                 altura=470,
             )
-            st.plotly_chart(fig_acesso, width="stretch", config={"displaylogo": False})
+            st.plotly_chart(fig_acesso, width="stretch",
+                            config={"displaylogo": False})
         else:
             if meta_raster:
                 bounds = meta_raster["bounds_folium"]
-                centro = [(bounds[0][0] + bounds[1][0]) / 2, (bounds[0][1] + bounds[1][1]) / 2]
+                centro = [(bounds[0][0] + bounds[1][0]) / 2,
+                          (bounds[0][1] + bounds[1][1]) / 2]
             else:
                 bounds = None
                 centro = [-5.09, -42.80]
-            m_ac = folium.Map(location=centro, zoom_start=12, tiles=None, prefer_canvas=True)
+            m_ac = folium.Map(location=centro, zoom_start=12,
+                              tiles=None, prefer_canvas=True)
             m_ac.get_root().header.add_child(
-                folium.Element("<style>.leaflet-container { background: #eef3f7; }</style>")
+                folium.Element(
+                    "<style>.leaflet-container { background: #eef3f7; }</style>")
             )
             folium.GeoJson(
                 geojson_bairros,
@@ -713,19 +765,25 @@ with tab3:
                 ),
             ).add_to(m_ac)
             if "buffers" in camadas:
-                adicionar_camada_vetor(m_ac, camadas["buffers"], "Raio de 500 m", "#3182CE", opacidade_fill=0.14, peso=0.5)
+                adicionar_camada_vetor(
+                    m_ac, camadas["buffers"], "Raio de 500 m", "#3182CE", opacidade_fill=0.14, peso=0.5)
             if "parques" in camadas:
-                adicionar_camada_vetor(m_ac, camadas["parques"], "Parques", "#166534", opacidade_fill=0.65, peso=1.0)
+                adicionar_camada_vetor(
+                    m_ac, camadas["parques"], "Parques", "#166534", opacidade_fill=0.65, peso=1.0)
             if "pracas" in camadas:
-                adicionar_camada_vetor(m_ac, camadas["pracas"], "Praças", "#4ADE80", opacidade_fill=0.75, peso=0.8)
+                adicionar_camada_vetor(
+                    m_ac, camadas["pracas"], "Praças", "#4ADE80", opacidade_fill=0.75, peso=0.8)
             if bounds:
                 m_ac.fit_bounds(bounds)
-            st_folium(m_ac, width=None, height=455, returned_objects=[], key=f"mapa_acesso_{len(selecionados)}")
-            st.caption("Verde escuro: parques · Verde claro: praças · Azul suave: raio de 500 m ao redor deles.")
+            st_folium(m_ac, width=None, height=455, returned_objects=[],
+                      key=f"mapa_acesso_{len(selecionados)}")
+            st.caption(
+                "Verde escuro: parques · Verde claro: praças · Azul suave: raio de 500 m ao redor deles.")
 
     with col_ab:
         st.subheader("Menores taxas de acesso")
-        piores = df_filtro.sort_values(["pct_acesso_total", "populacao"], ascending=[True, False]).head(12)
+        piores = df_filtro.sort_values(
+            ["pct_acesso_total", "populacao"], ascending=[True, False]).head(12)
         piores_ord = piores.iloc[::-1].copy()
         max_x = float(piores_ord["pct_acesso_total"].max())
 
@@ -737,7 +795,8 @@ with tab3:
             color="anomalia_termica_c",
             color_continuous_scale=ESCALA_CALOR,
             range_color=[-vmax_calor, vmax_calor],
-            custom_data=["NM_BAIRRO", "texto_acesso", "texto_pop", "texto_calor"],
+            custom_data=["NM_BAIRRO", "texto_acesso",
+                         "texto_pop", "texto_calor"],
         )
         fig_bar.update_traces(
             texttemplate="%{x:.0f}%",
@@ -752,12 +811,16 @@ with tab3:
         fig_bar.update_layout(
             height=485,
             margin={"t": 12, "r": 24, "b": 36, "l": 6},
-            xaxis={"range": [0, max(max_x * 1.25, 18)], "title": "Área a até 500 m (%)"},
-            yaxis={"title": "", "categoryorder": "array", "categoryarray": piores_ord["NM_BAIRRO"].tolist()},
+            xaxis={"range": [0, max(max_x * 1.25, 18)],
+                   "title": "Área a até 500 m (%)"},
+            yaxis={"title": "", "categoryorder": "array",
+                   "categoryarray": piores_ord["NM_BAIRRO"].tolist()},
             coloraxis_colorbar={"title": "°C", "thickness": 10, "len": 0.65},
-            hoverlabel={"bgcolor": "white", "font_size": 13, "bordercolor": "#CBD2D9"},
+            hoverlabel={"bgcolor": "white",
+                        "font_size": 13, "bordercolor": "#CBD2D9"},
         )
-        st.plotly_chart(fig_bar, width="stretch", config={"displaylogo": False})
+        st.plotly_chart(fig_bar, width="stretch",
+                        config={"displaylogo": False})
 
 
 # =========================================================
@@ -789,11 +852,14 @@ with tab4:
 
         k1, k2, k3 = st.columns(3)
         k1.metric("População no recorte", fmt_br(pop_filtro, 0))
-        k2.metric("Renda mediana entre bairros", f"R$ {fmt_br(df_renda_filtro['renda_media'].median(), 0)}")
+        k2.metric("Renda mediana entre bairros",
+                  f"R$ {fmt_br(df_renda_filtro['renda_media'].median(), 0)}")
         if not esta_filtrado:
-            k3.metric("Bairros com renda até R$ 1.500", f"{qtd_ate_1500} ({fmt_br(qtd_ate_1500 / len(df_renda_filtro) * 100, 0)}%)")
+            k3.metric("Bairros com renda até R$ 1.500",
+                      f"{qtd_ate_1500} ({fmt_br(qtd_ate_1500 / len(df_renda_filtro) * 100, 0)}%)")
         else:
-            k3.metric("Bairros com renda até R$ 1.500", f"{qtd_ate_1500} de {len(df_renda_filtro)}")
+            k3.metric("Bairros com renda até R$ 1.500",
+                      f"{qtd_ate_1500} de {len(df_renda_filtro)}")
 
         v1, v2 = st.columns([1.05, 1])
         with v1:
@@ -804,7 +870,8 @@ with tab4:
                 coluna="renda_media",
                 titulo_barra="Renda (R$)",
                 escala_cor=ESCALA_RENDA,
-                custom_cols=["NM_BAIRRO", "texto_renda", "texto_pop", "texto_acesso", "texto_calor"],
+                custom_cols=["NM_BAIRRO", "texto_renda",
+                             "texto_pop", "texto_acesso", "texto_calor"],
                 hover_template=(
                     "<b>%{customdata[0]}</b><br>"
                     "Renda média: %{customdata[1]}<br>"
@@ -815,21 +882,25 @@ with tab4:
                 range_color=[rmin, rmax],
                 altura=480,
             )
-            st.plotly_chart(fig_renda, width="stretch", config={"displaylogo": False})
+            st.plotly_chart(fig_renda, width="stretch",
+                            config={"displaylogo": False})
 
         with v2:
             st.subheader("Renda × acesso a parques e praças")
             fig_vr = go.Figure()
             if esta_filtrado:
-                df_bg = df_renda_cidade[~df_renda_cidade["NM_BAIRRO"].isin(selecionados)]
+                df_bg = df_renda_cidade[~df_renda_cidade["NM_BAIRRO"].isin(
+                    selecionados)]
                 fig_vr.add_trace(
                     go.Scatter(
                         x=df_bg["renda_media"],
                         y=df_bg["pct_acesso_total"],
                         mode="markers",
                         name="Demais bairros",
-                        marker={"size": 8, "color": COR_NEUTRA, "opacity": 0.55},
-                        customdata=df_bg[["NM_BAIRRO", "texto_renda", "texto_acesso", "texto_calor"]].values,
+                        marker={"size": 8, "color": COR_NEUTRA,
+                                "opacity": 0.55},
+                        customdata=df_bg[["NM_BAIRRO", "texto_renda",
+                                          "texto_acesso", "texto_calor"]].values,
                         hovertemplate=(
                             "<b>%{customdata[0]}</b><br>"
                             "Renda: %{customdata[1]}<br>"
@@ -838,7 +909,8 @@ with tab4:
                         ),
                     )
                 )
-                tam_fg = np.clip(np.sqrt(df_renda_filtro["populacao"].fillna(0)) * 0.16, 12, 26)
+                tam_fg = np.clip(
+                    np.sqrt(df_renda_filtro["populacao"].fillna(0)) * 0.16, 12, 26)
                 fig_vr.add_trace(
                     go.Scatter(
                         x=df_renda_filtro["renda_media"],
@@ -853,7 +925,8 @@ with tab4:
                             "cmax": vmax_calor,
                             "line": {"color": COR_DESTAQUE, "width": 1.8},
                         },
-                        customdata=df_renda_filtro[["NM_BAIRRO", "texto_renda", "texto_acesso", "texto_calor"]].values,
+                        customdata=df_renda_filtro[[
+                            "NM_BAIRRO", "texto_renda", "texto_acesso", "texto_calor"]].values,
                         hovertemplate=(
                             "<b>%{customdata[0]}</b><br>"
                             "Renda: %{customdata[1]}<br>"
@@ -863,7 +936,8 @@ with tab4:
                     )
                 )
             else:
-                tam = np.clip(np.sqrt(df_renda_cidade["populacao"].fillna(0)) * 0.16, 7, 25)
+                tam = np.clip(
+                    np.sqrt(df_renda_cidade["populacao"].fillna(0)) * 0.16, 7, 25)
                 fig_vr.add_trace(
                     go.Scatter(
                         x=df_renda_cidade["renda_media"],
@@ -879,7 +953,8 @@ with tab4:
                             "line": {"color": "#FFFFFF", "width": 0.6},
                             "colorbar": {"title": "°C vs. média", "thickness": 12, "len": 0.7},
                         },
-                        customdata=df_renda_cidade[["NM_BAIRRO", "texto_renda", "texto_acesso", "texto_calor"]].values,
+                        customdata=df_renda_cidade[[
+                            "NM_BAIRRO", "texto_renda", "texto_acesso", "texto_calor"]].values,
                         hovertemplate=(
                             "<b>%{customdata[0]}</b><br>"
                             "Renda: %{customdata[1]}<br>"
@@ -894,14 +969,17 @@ with tab4:
                 xaxis_title="Renda média do responsável (R$)",
                 yaxis_title="Área a até 500 m de parques ou praças (%)",
                 showlegend=False,
-                hoverlabel={"bgcolor": "white", "font_size": 13, "bordercolor": "#CBD2D9"},
+                hoverlabel={"bgcolor": "white",
+                            "font_size": 13, "bordercolor": "#CBD2D9"},
             )
-            st.plotly_chart(fig_vr, width="stretch", config={"displaylogo": False})
+            st.plotly_chart(fig_vr, width="stretch",
+                            config={"displaylogo": False})
 
     n_sem_renda = int(df["renda_ausente"].sum())
     if n_sem_renda > 0:
         lbl = "1 bairro não possui" if n_sem_renda == 1 else f"{n_sem_renda} bairros não possuem"
-        st.caption(f"Nota: {lbl} renda média divulgada pelo IBGE 2022 por sigilo estatístico.")
+        st.caption(
+            f"Nota: {lbl} renda média divulgada pelo IBGE 2022 por sigilo estatístico.")
 
 
 # =========================================================
@@ -910,14 +988,18 @@ with tab4:
 with tab5:
     st.markdown("**Escolha um cenário pronto ou ajuste os pesos manualmente:**")
     bp1, bp2, bp3 = st.columns(3)
-    bp1.button("Equilibrado (25% cada)", on_click=aplicar_preset, args=(25, 25, 25, 25), width="stretch")
-    bp2.button("Foco em calor e verde", on_click=aplicar_preset, args=(40, 30, 15, 15), width="stretch")
-    bp3.button("Foco em renda e acesso", on_click=aplicar_preset, args=(15, 15, 35, 35), width="stretch")
+    bp1.button("Equilibrado (25% cada)", on_click=aplicar_preset,
+               args=(25, 25, 25, 25), width="stretch")
+    bp2.button("Foco em calor e verde", on_click=aplicar_preset,
+               args=(40, 30, 15, 15), width="stretch")
+    bp3.button("Foco em renda e acesso", on_click=aplicar_preset,
+               args=(15, 15, 35, 35), width="stretch")
 
     s1, s2, s3, s4 = st.columns(4)
     w_calor = s1.slider("Mais calor", 0, 100, step=5, key="w_calor")
     w_verde = s2.slider("Falta de verde", 0, 100, step=5, key="w_verde")
-    w_acesso = s3.slider("Falta de parques/praças", 0, 100, step=5, key="w_acesso")
+    w_acesso = s3.slider("Falta de parques/praças", 0,
+                         100, step=5, key="w_acesso")
     w_renda = s4.slider("Menor renda", 0, 100, step=5, key="w_renda")
 
     pesos = {
@@ -928,7 +1010,8 @@ with tab5:
     }
 
     if sum(pesos.values()) == 0:
-        st.warning("Aumente pelo menos um dos pesos acima de zero para montar o ranking.")
+        st.warning(
+            "Aumente pelo menos um dos pesos acima de zero para montar o ranking.")
     else:
         df_sim = df_filtro.copy()
         num = pd.Series(0.0, index=df_sim.index)
@@ -938,9 +1021,12 @@ with tab5:
                 valido = df_sim[col].notna()
                 num += df_sim[col].fillna(0) * peso
                 den += valido.astype(float) * peso
-        df_sim["score_simulado"] = np.round(np.where(den > 0, (num / den) * 100, np.nan), 1)
-        df_sim["texto_score"] = df_sim["score_simulado"].apply(lambda v: f"{fmt_br(v, 1)} de 100")
-        df_sim = df_sim.sort_values("score_simulado", ascending=False).reset_index(drop=True)
+        df_sim["score_simulado"] = np.round(
+            np.where(den > 0, (num / den) * 100, np.nan), 1)
+        df_sim["texto_score"] = df_sim["score_simulado"].apply(
+            lambda v: f"{fmt_br(v, 1)} de 100")
+        df_sim = df_sim.sort_values(
+            "score_simulado", ascending=False).reset_index(drop=True)
 
         top3 = df_sim["NM_BAIRRO"].head(3).tolist()
         lista_top3 = ", ".join(f"<b>{html.escape(n)}</b>" for n in top3)
@@ -959,7 +1045,8 @@ with tab5:
                 coluna="score_simulado",
                 titulo_barra="Prioridade",
                 escala_cor=ESCALA_PRIORIDADE,
-                custom_cols=["NM_BAIRRO", "texto_score", "texto_calor", "texto_acesso", "texto_renda"],
+                custom_cols=["NM_BAIRRO", "texto_score",
+                             "texto_calor", "texto_acesso", "texto_renda"],
                 hover_template=(
                     "<b>%{customdata[0]}</b><br>"
                     "Prioridade: %{customdata[1]}<br>"
@@ -970,7 +1057,8 @@ with tab5:
                 range_color=[0, 100],
                 altura=480,
             )
-            st.plotly_chart(fig_pri, width="stretch", config={"displaylogo": False})
+            st.plotly_chart(fig_pri, width="stretch",
+                            config={"displaylogo": False})
 
         with p2:
             qtd_tab = min(15, len(df_sim))
