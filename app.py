@@ -12,59 +12,62 @@ from src.dados import Contexto, carregar_dados, frase_lista_bairros
 st.set_page_config(page_title="Sombra é privilégio? — Teresina-PI", page_icon="🌳", layout="wide")
 graficos.aplicar_estilo()
 
-# Uma aba por pergunta da análise; a metodologia fica fora da numeração
-ABAS = {
-    "1. Onde está o calor": calor,
-    "2. Calor × vegetação": vegetacao,
-    "3. Acesso a pé (500 m)": acesso,
-    "4. Quem é mais vulnerável": vulnerabilidade,
-    "5. Onde arborizar primeiro": prioridade,
-    "Metodologia": metodologia,
-}
+# (rótulo no menu, pergunta exibida como título, módulo, endereço da página)
+PAGINAS = [
+    ("1. Calor", "Onde está o calor em Teresina?", calor, "calor"),
+    ("2. Vegetação", "Qual a relação entre calor e vegetação?", vegetacao, "vegetacao"),
+    ("3. Acesso a pé", "Quem vive a até 500 m de parques e praças?", acesso, "acesso"),
+    ("4. Vulnerabilidade", "Quem é mais vulnerável?", vulnerabilidade, "vulnerabilidade"),
+    ("5. Prioridade", "Onde arborizar primeiro?", prioridade, "prioridade"),
+    ("Metodologia", "Como a análise foi feita?", metodologia, "metodologia"),
+]
 
 
 def limpar_filtros() -> None:
     st.session_state["filtro_bairros"] = []
 
 
-def barra_lateral(df) -> list:
+def main() -> None:
+    df, geojson, meta, camadas = carregar_dados()
+
+    # Regravar a chave impede o Streamlit de descartar os pesos ao trocar de página
+    for chave in config.CRITERIOS:
+        if chave in st.session_state:
+            st.session_state[chave] = st.session_state[chave]
+
+    # Só a página aberta é executada; ctx é definido abaixo, antes de atual.run()
+    paginas = [
+        st.Page(lambda m=modulo: m.mostrar(ctx), title=rotulo, url_path=url, default=i == 0)
+        for i, (rotulo, _, modulo, url) in enumerate(PAGINAS)
+    ]
+    atual = st.navigation(paginas, position="hidden")
+
     with st.sidebar:
-        st.header("Explorar bairros")
+        st.markdown("### Sombra é privilégio?")
+        for i, pagina in enumerate(paginas):
+            # A chave do contêiner vira classe CSS, usada para destacar o item ativo
+            ativo = pagina.url_path == atual.url_path
+            with st.container(key="menu_ativo" if ativo else f"menu_{i}"):
+                st.page_link(pagina)
+        st.divider()
         selecionados = st.multiselect(
-            "Selecione um ou mais bairros", options=sorted(df["NM_BAIRRO"].unique()),
+            "Filtrar bairro", options=sorted(df["NM_BAIRRO"].unique()),
             placeholder="Todos os bairros", key="filtro_bairros")
         if selecionados:
             st.button("Limpar filtros", on_click=limpar_filtros, width="stretch")
-        st.divider()
-        st.markdown("**Como ler este painel**")
-        st.markdown(
-            "- **Calor:** diferença em °C acima ou abaixo da média de Teresina.\n"
-            "- **Verde:** índice de vegetação (NDVI) visto por satélite; quanto maior, mais vegetação ativa.\n"
-            "- **Acesso a pé:** o que está a até **500 m** (~6 min) de parques ou praças.\n"
-            "- Detalhes e fontes na aba **Metodologia**.")
-    return selecionados
+        with st.expander("Como ler este painel"):
+            st.markdown(
+                "- **▲ / ▼:** mais quente ou mais fresco que a média da cidade.\n"
+                "- **Verde:** índice de vegetação (NDVI) visto por satélite.\n"
+                "- **Acesso a pé:** até 500 m (~6 min) de parques ou praças.")
 
-
-def cabecalho(selecionados: list) -> None:
-    if not selecionados:
-        st.title("Sombra é privilégio? Uma análise de como o calor afeta os bairros de Teresina-PI")
-        st.markdown(f"Bairros de Teresina-PI · Período de {config.PERIODO} · "
-                    "População e renda do Censo IBGE 2022")
-        return
-    st.title(f"🌳 Recorte: {frase_lista_bairros(selecionados)}")
-    st.markdown("Use **Limpar filtros** na lateral para voltar à visão completa.")
-
-
-def main() -> None:
-    df, geojson, meta, camadas = carregar_dados()
-    selecionados = barra_lateral(df)
     df_filtro = df[df["NM_BAIRRO"].isin(selecionados)] if selecionados else df
     ctx = Contexto(df, df_filtro, selecionados, geojson, meta, camadas)
 
-    cabecalho(selecionados)
-    for aba, modulo in zip(st.tabs(list(ABAS)), ABAS.values()):
-        with aba:
-            modulo.mostrar(ctx)
+    st.title(next(pergunta for rotulo, pergunta, _, _ in PAGINAS if rotulo == atual.title))
+    recorte = f" · Recorte: {frase_lista_bairros(selecionados)}" if selecionados else ""
+    st.markdown(f"Teresina-PI · {config.PERIODO} · Censo IBGE 2022{recorte}")
+    atual.run()
 
 
 main()

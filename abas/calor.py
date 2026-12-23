@@ -23,15 +23,18 @@ def _resumo(dados) -> str:
 
 def _tabela(dados, titulo: str) -> None:
     st.subheader(titulo)
-    st.dataframe(
-        dados[["NM_BAIRRO", "anomalia_termica_c", "classe_verde"]],
-        hide_index=True, width="stretch",
-        column_config={
-            "NM_BAIRRO": "Bairro",
-            "anomalia_termica_c": st.column_config.NumberColumn("°C vs. média", format="%+.1f"),
-            "classe_verde": "Vegetação",
-        },
-    )
+    linhas = []
+    for _, bairro in dados.iterrows():
+        valor = bairro["anomalia_termica_c"]
+        # Seta e sinal repetem a informação da cor, para quem não distingue as cores
+        if valor >= config.TOLERANCIA_C:
+            calor = f'<span class="quente">▲ +{fmt_br(valor)} °C</span>'
+        elif valor <= -config.TOLERANCIA_C:
+            calor = f'<span class="fresco">▼ −{fmt_br(abs(valor))} °C</span>'
+        else:
+            calor = "≈ média"
+        linhas.append([html.escape(bairro["NM_BAIRRO"]), calor, bairro["classe_verde"]])
+    graficos.tabela_html(["Bairro", "Calor", "Vegetação"], linhas)
 
 
 def mostrar(ctx: Contexto) -> None:
@@ -50,7 +53,7 @@ def mostrar(ctx: Contexto) -> None:
 
     col_mapa, col_tabela = st.columns([1.85, 1])
     limite = float(ctx.df["anomalia_termica_c"].abs().max())
-    with col_mapa:
+    with col_mapa, st.container(key="cartao_mapa"):
         st.subheader("Diferença de calor por bairro")
         graficos.exibir(graficos.mapa_coropletico(
             dados, ctx.geojson, "anomalia_termica_c", "°C vs. média", config.ESCALA_CALOR,
@@ -61,7 +64,7 @@ def mostrar(ctx: Contexto) -> None:
         ))
         st.caption("Azul indica bairros mais frescos que a média; vermelho, mais quentes.")
 
-    with col_tabela:
+    with col_tabela, st.container(key="cartao_ranking"):
         ordenado = dados.sort_values("anomalia_termica_c", ascending=False)
         # Com menos de 12 bairros, os dois rankings de 6 repetiriam linhas
         if len(dados) < 12:
@@ -69,4 +72,5 @@ def mostrar(ctx: Contexto) -> None:
         else:
             _tabela(ordenado.head(6), "6 mais quentes")
             _tabela(ordenado.tail(6).iloc[::-1], "6 mais frescos")
+
             

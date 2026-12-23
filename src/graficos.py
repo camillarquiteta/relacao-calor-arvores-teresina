@@ -13,11 +13,25 @@ from src.dados import Contexto
 
 CSS = """
 <style>
-  .resumo-box { background:#F4F7F5; border-left:4px solid #2E6F4E; padding:.85rem 1.1rem;
-    border-radius:6px; margin:.4rem 0 1rem 0; color:#1F2933; font-size:.96rem; line-height:1.5; }
-  .resumo-box b { color:#163A29; }
+  .block-container { padding-top:2.5rem; }
+  h1 { font-size:1.75rem !important; }
+  [data-testid="stSidebar"] a { width:100%; min-height:44px; align-items:center; border-radius:8px; padding:0 .75rem; }
+  .st-key-menu_ativo a { background:#C5E384 !important; }
+  .st-key-menu_ativo a * { color:#14281F !important; font-weight:600; }
+  [data-testid="stMetric"] { background:#FFF; border:1px solid #D5DDD8; border-radius:10px; padding:1rem; }
+  [data-testid="stPlotlyChart"], [class*="st-key-cartao"] { background:#FFF; border:1px solid #D5DDD8; border-radius:10px; }
+  [class*="st-key-cartao"] { padding:1rem; }
+  [class*="st-key-cartao"] [data-testid="stPlotlyChart"] { border:0; }
+  table.tabela { width:100%; border-collapse:collapse; background:#FFF; font-size:.95rem; }
+  table.tabela th, table.tabela td { border:0 !important; border-bottom:1px solid #E3E8E5 !important;
+    padding:.45rem .5rem; text-align:right; }
+  table.tabela th:first-child, table.tabela td:first-child { text-align:left; }
+  .quente { color:#A3360A; font-weight:600; }
+  .fresco { color:#1D4E89; font-weight:600; }
+  .resumo-box { background:#FFF; border:1px solid #D5DDD8; border-radius:10px; padding:.85rem 1.1rem;
+    margin:.4rem 0 1rem 0; color:#1F2933; line-height:1.5; }
   .legenda-barra { height:10px; border-radius:5px; margin:.45rem 0 .25rem 0; }
-  .legenda-labels { display:flex; justify-content:space-between; font-size:.78rem; color:#52606D; }
+  .legenda-labels { display:flex; justify-content:space-between; font-size:.85rem; color:#4B5563; }
 </style>
 """
 ROTULO_HOVER = {"bgcolor": "white", "font_size": 13, "bordercolor": config.COR_NEUTRA}
@@ -29,6 +43,14 @@ def aplicar_estilo() -> None:
 
 def caixa_resumo(texto_html: str) -> None:
     st.markdown(f'<div class="resumo-box">{texto_html}</div>', unsafe_allow_html=True)
+
+
+def tabela_html(cabecalho: list, linhas: list) -> None:
+    """Tabela estática e legível; as células já chegam formatadas e escapadas."""
+    topo = "".join(f"<th>{c}</th>" for c in cabecalho)
+    corpo = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in linha) + "</tr>" for linha in linhas)
+    st.markdown(f'<table class="tabela"><thead><tr>{topo}</tr></thead><tbody>{corpo}</tbody></table>',
+                unsafe_allow_html=True)
 
 
 def legenda_gradiente(cores: list, esquerda: str, centro: str, direita: str) -> None:
@@ -125,4 +147,3 @@ def contornos(mapa, ctx: Contexto, campos, apelidos, preenchimento=0.0) -> None:
 
     folium.GeoJson(ctx.geojson, style_function=estilo,
                    tooltip=folium.GeoJsonTooltip(fields=campos, aliases=apelidos)).add_to(mapa)
-    

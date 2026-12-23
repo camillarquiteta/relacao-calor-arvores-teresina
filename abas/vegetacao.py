@@ -15,7 +15,6 @@ def _resumo(df) -> str:
     texto = (f"<b>Vegetação × calor:</b> entre os {len(df)} bairros, a correlação é "
              f"<b>r = {fmt_br(r, 2)}</b> (quanto mais perto de −1, mais os bairros verdes tendem "
              "a ser os mais frescos). Correlação, sozinha, não prova causa.")
-
     exemplo = df[df["NM_BAIRRO"] == config.BAIRRO_EXEMPLO]
     if not exemplo.empty:
         bairro = exemplo.iloc[0]

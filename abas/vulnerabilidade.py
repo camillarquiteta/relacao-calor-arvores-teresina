@@ -20,18 +20,33 @@ def _perfil(nome: str, grupo: pd.DataFrame) -> dict:
     }
 
 
+# Diferença de acesso, em pontos percentuais, a partir da qual é tratada como relevante
+DIF_ACESSO_PP = 5
+
+
 def _resumo(menor: dict, maior: dict) -> str:
-    # A frase é montada a partir dos números: a conclusão muda se os dados mudarem
-    dif = menor["calor"] - maior["calor"]
-    if abs(dif) < config.TOLERANCIA_C:
-        calor = "têm calor médio parecido com o dos"
+    # Conclusão e números saem dos dados: o texto muda se os dados mudarem
+    calor = menor["calor"] - maior["calor"]
+    mais_quente = calor >= config.TOLERANCIA_C
+    menos_acesso = maior["acesso"] - menor["acesso"] >= DIF_ACESSO_PP
+    if menos_acesso and not mais_quente:
+        conclusao = "Nestes dados, o privilégio está no acesso a parques e praças, não na temperatura."
+    elif menos_acesso:
+        conclusao = "A desigualdade aparece na temperatura e no acesso a parques e praças."
+    elif mais_quente:
+        conclusao = "A desigualdade aparece na temperatura, não no acesso."
     else:
-        sentido = "quentes" if dif > 0 else "frescos"
-        calor = f"são, em média, <b>{fmt_br(abs(dif))} °C mais {sentido}</b> que os"
-    return (f"<b>Sombra é privilégio?</b> Os bairros do quarto de menor renda {calor} do quarto "
-            f"de maior renda. A até 500 m de parques ou praças estão "
-            f"<b>{fmt_br(menor['acesso'], 0)}%</b> dos moradores no primeiro grupo e "
-            f"<b>{fmt_br(maior['acesso'], 0)}%</b> no segundo.")
+        conclusao = "Não há desvantagem clara para os bairros de menor renda."
+
+    if abs(calor) < config.TOLERANCIA_C:
+        temperatura = "têm calor médio parecido com o dos"
+    else:
+        sentido = "quentes" if calor > 0 else "frescos"
+        temperatura = f"são, em média, {fmt_br(abs(calor))} °C mais {sentido} que os"
+    return (f"<b>Sombra é privilégio? {conclusao}</b><br>"
+            f"{'Só ' if menos_acesso else ''}<b>{fmt_br(menor['acesso'], 0)}%</b> dos moradores do quarto de menor renda estão a "
+            f"até 500 m de um parque ou praça, contra <b>{fmt_br(maior['acesso'], 0)}%</b> no de maior "
+            f"renda. Os bairros de menor renda {temperatura} de maior renda.")
 
 
 def mostrar(ctx: Contexto) -> None:
@@ -42,15 +57,10 @@ def mostrar(ctx: Contexto) -> None:
     maior = _perfil(f"Maior renda (a partir de R$ {fmt_br(q75, 0)})", cidade[cidade["renda_media"] >= q75])
     graficos.caixa_resumo(_resumo(menor, maior))
 
-    st.dataframe(
-        pd.DataFrame([menor, maior]), hide_index=True, width="stretch",
-        column_config={
-            "grupo": "Grupo de bairros",
-            "calor": st.column_config.NumberColumn("Calor (°C vs. média)", format="%+.1f"),
-            "ndvi": st.column_config.NumberColumn("NDVI", format="%.2f"),
-            "acesso": st.column_config.NumberColumn("Moradores a até 500 m", format="%.0f%%"),
-            "moradores": st.column_config.NumberColumn("Moradores", format="%d"),
-        },
+    graficos.tabela_html(
+        ["Grupo de bairros", "Calor vs. média", "NDVI", "A até 500 m", "Moradores"],
+        [[g["grupo"], f'{"+" if g["calor"] > 0 else ""}{fmt_br(g["calor"])} °C', fmt_br(g["ndvi"], 2),
+          f'{fmt_br(g["acesso"], 0)}%', fmt_br(g["moradores"], 0)] for g in (menor, maior)],
     )
     st.caption("Comparação feita com a cidade inteira; médias ponderadas pela população.")
 
