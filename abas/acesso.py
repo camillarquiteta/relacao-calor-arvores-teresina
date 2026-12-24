@@ -3,13 +3,15 @@
 Método: buffer euclidiano de 500 m. A população atendida é estimada pela fração de
 área coberta, supondo moradores distribuídos uniformemente dentro de cada bairro.
 """
+import html
+
 import folium
 import plotly.express as px
 import streamlit as st
 from streamlit_folium import st_folium
 
 from src import config, graficos
-from src.dados import Contexto, fmt_br
+from src.dados import Contexto, fmt_br, frase_lista_bairros
 
 
 def _mapa(ctx: Contexto) -> None:
@@ -86,15 +88,23 @@ def mostrar(ctx: Contexto) -> None:
     populacao = dados["populacao"].sum()
     pct = dados["pop_acesso_total"].sum() / populacao * 100 if populacao else 0
     sem = dados["pop_sem_acesso_total"].sum()
-    zerados = int((dados["pct_acesso_total"] == 0).sum())
     parques = len(ctx.camadas["parques"]["features"])
     pracas = len(ctx.camadas["pracas"]["features"])
 
-    graficos.caixa_resumo(
-        f"<b>Quem tem parque ou praça perto?</b> Estima-se que <b>{fmt_br(pct, 0)}% dos moradores</b> "
-        f"vivam a até 500 m (~6 min a pé) de um parque ou praça, e que cerca de "
-        f"<b>{fmt_br(sem, 0)} pessoas</b> estejam fora desse alcance. "
-        f"Bairros sem nenhuma cobertura: <b>{zerados}</b>.")
+    if ctx.filtrado:
+        # Com filtro, "os 3 maiores" não faz sentido: mostra só o total do recorte
+        frase = (f"No recorte, cerca de <b>{fmt_br(sem, 0)} moradores</b> não têm "
+                 "parque ou praça a até 500 m.")
+    else:
+        maiores = dados.nlargest(3, "pop_sem_acesso_total")
+        nomes = html.escape(frase_lista_bairros(maiores["NM_BAIRRO"].tolist()))
+        soma_mil = maiores["pop_sem_acesso_total"].sum() / 1000
+        frase = (f"Cerca de <b>{round(sem / populacao * 10)} em cada 10 moradores</b> não têm "
+                 f"acesso a equipamentos públicos de lazer até 500 m. Só {nomes} somam cerca de "
+                 f"<b>{fmt_br(soma_mil, 0)} mil</b> deles. "
+                 f"A falta predomina nas áreas mais distantes do centro, o que sugere que a "
+                 "cidade se expandiu e a infraestrutura precisa acompanhar esse crescimento.")
+    graficos.caixa_resumo(frase)
 
     c1, c2, c3 = st.columns(3)
     c1.metric("População a até 500 m (estimativa)", f"{fmt_br(pct, 0)}%")

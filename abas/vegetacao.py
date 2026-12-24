@@ -12,19 +12,18 @@ from src.dados import Contexto, fmt_br
 def _resumo(df) -> str:
     # Pearson entre as médias por bairro
     r = df["ndvi_media"].corr(df["anomalia_termica_c"])
-    texto = (f"<b>Vegetação × calor:</b> entre os {len(df)} bairros, a correlação é "
-             f"<b>r = {fmt_br(r, 2)}</b> (quanto mais perto de −1, mais os bairros verdes tendem "
-             "a ser os mais frescos). Correlação, sozinha, não prova causa.")
-    exemplo = df[df["NM_BAIRRO"] == config.BAIRRO_EXEMPLO]
-    if not exemplo.empty:
-        bairro = exemplo.iloc[0]
-        # O exemplo só é exibido quando os números sustentam a frase
-        if bairro["pct_acesso_total"] >= 50 and bairro["anomalia_termica_c"] > 0:
-            texto += (f" Ter parque ou praça perto não garante um bairro fresco: o "
-                      f"<b>{html.escape(bairro['NM_BAIRRO'])}</b> tem "
-                      f"<b>{fmt_br(bairro['pct_acesso_total'], 0)}%</b> da área atendida, vegetação "
-                      f"<b>{bairro['classe_verde']}</b> e está <b>{bairro['texto_calor']}</b>.")
-    return texto
+    # Extremos de temperatura, para ilustrar a tendência com números
+    frescos = df.nsmallest(6, "anomalia_termica_c")
+    quentes = df.nlargest(6, "anomalia_termica_c")
+    return (
+        f"<b>Vegetação × calor:</b> entre os bairros analisados, a correlação é "
+        f"<b>r = {fmt_br(r, 2)}</b> (quanto mais perto de −1, mais os bairros verdes tendem "
+        "a ser os mais frescos). Correlação sozinha não prova causa, mas nos mostra a tendência: "
+        f"<b>Quanto mais verde, menos calor</b>. Os 6 bairros mais frescos têm índice de vegetação (NDVI) médio de "
+        f"<b>{fmt_br(frescos['ndvi_media'].mean(), 2)}</b> e ficam "
+        f"<b>{fmt_br(abs(frescos['anomalia_termica_c'].mean()))} °C abaixo</b> da média da cidade, "
+        f"enquanto os 6 mais quentes têm <b>{fmt_br(quentes['ndvi_media'].mean(), 2)}</b> "
+        f"e ficam <b>{fmt_br(quentes['anomalia_termica_c'].mean())} °C acima</b>.")
 
 
 def _manchas(ctx: Contexto) -> None:

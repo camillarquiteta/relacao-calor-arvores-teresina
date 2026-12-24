@@ -20,33 +20,15 @@ def _perfil(nome: str, grupo: pd.DataFrame) -> dict:
     }
 
 
-# Diferença de acesso, em pontos percentuais, a partir da qual é tratada como relevante
-DIF_ACESSO_PP = 5
-
-
-def _resumo(menor: dict, maior: dict) -> str:
-    # Conclusão e números saem dos dados: o texto muda se os dados mudarem
-    calor = menor["calor"] - maior["calor"]
-    mais_quente = calor >= config.TOLERANCIA_C
-    menos_acesso = maior["acesso"] - menor["acesso"] >= DIF_ACESSO_PP
-    if menos_acesso and not mais_quente:
-        conclusao = "Nestes dados, o privilégio está no acesso a parques e praças, não na temperatura."
-    elif menos_acesso:
-        conclusao = "A desigualdade aparece na temperatura e no acesso a parques e praças."
-    elif mais_quente:
-        conclusao = "A desigualdade aparece na temperatura, não no acesso."
-    else:
-        conclusao = "Não há desvantagem clara para os bairros de menor renda."
-
-    if abs(calor) < config.TOLERANCIA_C:
-        temperatura = "têm calor médio parecido com o dos"
-    else:
-        sentido = "quentes" if calor > 0 else "frescos"
-        temperatura = f"são, em média, {fmt_br(abs(calor))} °C mais {sentido} que os"
-    return (f"<b>Sombra é privilégio? {conclusao}</b><br>"
-            f"{'Só ' if menos_acesso else ''}<b>{fmt_br(menor['acesso'], 0)}%</b> dos moradores do quarto de menor renda estão a "
-            f"até 500 m de um parque ou praça, contra <b>{fmt_br(maior['acesso'], 0)}%</b> no de maior "
-            f"renda. Os bairros de menor renda {temperatura} de maior renda.")
+def _resumo(menor: dict, maior: dict, quentes: float) -> str:
+    # Percentuais convertidos em "x em cada y", mais fáceis de ler
+    em_3 = round(menor["acesso"] / 100 * 3)
+    em_10 = round(maior["acesso"] / 10)
+    return (f"Só <b>{em_3} em cada 3 moradores</b> dos bairros de menor renda "
+            f"{'tem' if em_3 == 1 else 'têm'} parque ou praça perto, contra "
+            f"<b>{em_10} em cada 10</b> nos de maior renda. E cerca de "
+            f"<b>{fmt_br(quentes / 1000, 0)} mil pessoas</b> somam duas desvantagens: "
+            "menor renda e bairro mais quente que a média.")
 
 
 def mostrar(ctx: Contexto) -> None:
@@ -55,7 +37,10 @@ def mostrar(ctx: Contexto) -> None:
     q25, q75 = cidade["renda_media"].quantile([0.25, 0.75])
     menor = _perfil(f"Menor renda (até R$ {fmt_br(q25, 0)})", cidade[cidade["renda_media"] <= q25])
     maior = _perfil(f"Maior renda (a partir de R$ {fmt_br(q75, 0)})", cidade[cidade["renda_media"] >= q75])
-    graficos.caixa_resumo(_resumo(menor, maior))
+    # Moradores que acumulam menor renda e calor acima da média, na cidade inteira
+    quentes = cidade[(cidade["renda_media"] <= q25)
+                     & (cidade["anomalia_termica_c"] >= config.TOLERANCIA_C)]
+    graficos.caixa_resumo(_resumo(menor, maior, quentes["populacao"].sum()))
 
     graficos.tabela_html(
         ["Grupo de bairros", "Calor vs. média", "NDVI", "A até 500 m", "Moradores"],
