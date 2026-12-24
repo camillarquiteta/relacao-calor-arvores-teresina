@@ -9,16 +9,18 @@ from abas import acesso, calor, metodologia, prioridade, vegetacao, vulnerabilid
 from src import config, graficos
 from src.dados import Contexto, carregar_dados, frase_lista_bairros
 
-st.set_page_config(page_title="Sombra é privilégio? — Teresina-PI", page_icon="🌳", layout="wide")
+st.set_page_config(
+    page_title="Sombra é privilégio? — Teresina-PI", page_icon="🌳", layout="wide")
 graficos.aplicar_estilo()
 
 # (rótulo no menu, pergunta exibida como título, módulo, endereço da página)
 PAGINAS = [
-    ("1. Calor", "Onde está o calor em Teresina?", calor, "calor"),
+    ("1. Calor", "O calor de superfície se distribui por igual?", calor, "calor"),
     ("2. Vegetação", "Qual a relação entre calor e vegetação?", vegetacao, "vegetacao"),
     ("3. Acesso a pé", "Quem vive a até 500 m de parques e praças?", acesso, "acesso"),
-    ("4. Vulnerabilidade", "Quem é mais vulnerável?", vulnerabilidade, "vulnerabilidade"),
-    ("5. Prioridade", "Onde arborizar primeiro?", prioridade, "prioridade"),
+    ("4. Vulnerabilidade", "Quem é mais vulnerável ao calor e à falta de parques?",
+     vulnerabilidade, "vulnerabilidade"),
+    ("5. Prioridade", "Onde e como intervir primeiro?", prioridade, "prioridade"),
     ("Metodologia", "Como a análise foi feita?", metodologia, "metodologia"),
 ]
 
@@ -30,17 +32,14 @@ def limpar_filtros() -> None:
 def main() -> None:
     df, geojson, meta, camadas = carregar_dados()
 
-    # Regravar a chave impede o Streamlit de descartar os pesos ao trocar de página
-    for chave in config.CRITERIOS:
-        if chave in st.session_state:
-            st.session_state[chave] = st.session_state[chave]
-
     # Só a página aberta é executada; ctx é definido abaixo, antes de atual.run()
     paginas = [
-        st.Page(lambda m=modulo: m.mostrar(ctx), title=rotulo, url_path=url, default=i == 0)
+        st.Page(lambda m=modulo: m.mostrar(ctx),
+                title=rotulo, url_path=url, default=i == 0)
         for i, (rotulo, _, modulo, url) in enumerate(PAGINAS)
     ]
     atual = st.navigation(paginas, position="hidden")
+    eh_metodologia = atual.url_path == "metodologia"
 
     with st.sidebar:
         st.markdown("### Sombra é privilégio?")
@@ -51,23 +50,36 @@ def main() -> None:
                 st.page_link(pagina)
         st.divider()
         selecionados = st.multiselect(
-            "Filtrar bairro", options=sorted(df["NM_BAIRRO"].unique()),
-            placeholder="Todos os bairros", key="filtro_bairros")
-        if selecionados:
-            st.button("Limpar filtros", on_click=limpar_filtros, width="stretch")
+            "Filtrar bairro",
+            options=sorted(df["NM_BAIRRO"].unique()),
+            placeholder="Todos os 123 bairros",
+            key="filtro_bairros",
+            disabled=eh_metodologia,
+            help="Na aba Metodologia os indicadores exibem sempre o painel completo.",
+        )
+        if selecionados and not eh_metodologia:
+            st.button("Limpar filtros",
+                      on_click=limpar_filtros, width="stretch")
         with st.expander("Como ler este painel"):
             st.markdown(
-                "- **▲ / ▼:** mais quente ou mais fresco que a média da cidade.\n"
-                "- **Verde:** índice de vegetação (NDVI) visto por satélite.\n"
-                "- **Acesso a pé:** até 500 m (~6 min) de parques ou praças.")
+                "- **▲ / ▼ (Calor):** diferença da **temperatura de superfície** (satélite, ~10h) "
+                "frente à média dos 123 bairros (28,7 °C TOA).\n"
+                "- **Vegetação (NDVI):** vigor fotossintético de dez. a jul. (inclui árvores e vegetação rasteira).\n"
+                "- **Acesso a pé:** fração da área do bairro a até 500 m em linha reta de parques ou praças."
+            )
 
-    df_filtro = df[df["NM_BAIRRO"].isin(selecionados)] if selecionados else df
-    ctx = Contexto(df, df_filtro, selecionados, geojson, meta, camadas)
+    ativos = [] if eh_metodologia else selecionados
+    df_filtro = df[df["NM_BAIRRO"].isin(ativos)] if ativos else df
+    ctx = Contexto(df, df_filtro, ativos, geojson, meta, camadas)
 
-    st.title(next(pergunta for rotulo, pergunta, _, _ in PAGINAS if rotulo == atual.title))
-    recorte = f" · Recorte: {frase_lista_bairros(selecionados)}" if selecionados else ""
-    st.markdown(f"Teresina-PI · {config.PERIODO} · Censo IBGE 2022{recorte}")
+    st.title(next(pergunta for rotulo, pergunta, _,
+             _ in PAGINAS if rotulo == atual.title))
+    recorte = f" · Recorte: {frase_lista_bairros(ativos)}" if ativos else ""
+    st.markdown(
+        f"Teresina-PI · Temperatura de superfície Landsat 8/9 ({config.PERIODO}) · Censo IBGE 2022{recorte}"
+    )
     atual.run()
 
 
-main()
+if __name__ == "__main__":
+    main()

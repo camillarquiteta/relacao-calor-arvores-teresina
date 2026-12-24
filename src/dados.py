@@ -1,4 +1,4 @@
-"""Carregamento dos dados, formatação em pt-BR e cálculo do índice de prioridade."""
+"""Carregamento dos dados, enriquecimento em memória, formatação pt-BR e tipologia."""
 import json
 import re
 from dataclasses import dataclass
@@ -67,10 +67,51 @@ def _ler_json(nome: str) -> dict:
     return json.loads((config.DATA_DIR / nome).read_text(encoding="utf-8"))
 
 
+def classificar_tipologia(df: pd.DataFrame) -> pd.DataFrame:
+    """Classifica cada bairro em uma das 5 frentes mutuamente exclusivas de intervenção."""
+    saida = df.copy()
+    mediana_renda = float(saida.loc[~saida["renda_ausente"], "renda_media"].median())
+
+    quente = saida["anomalia_termica_c"] >= config.CORTE_CALOR_C
+    sem_acesso = saida["pct_acesso_total"] < config.CORTE_ACESSO_PCT
+    renda_menor = saida["renda_media"].le(mediana_renda)
+
+    saida["tipologia_id"] = np.select(
+        [
+            quente & sem_acesso,
+            quente & (~sem_acesso) & renda_menor,
+            quente & (~sem_acesso) & (~renda_menor),
+            (~quente) & sem_acesso,
+            (~quente) & (~sem_acesso),
+        ],
+        [1, 2, 3, 4, 5],
+        default=5,
+    )
+    saida["tipologia_curta"] = saida["tipologia_id"].map(lambda i: config.TIPOLOGIAS[i][0])
+    saida["tipologia_nome"] = saida["tipologia_id"].map(lambda i: config.TIPOLOGIAS[i][1])
+    saida["tipologia_acao"] = saida["tipologia_id"].map(lambda i: config.TIPOLOGIAS[i][2])
+    saida["tipologia_cor"] = saida["tipologia_id"].map(lambda i: config.TIPOLOGIAS[i][3])
+    # Na frente 4 (expansão sem parques/praças), prioriza quem está fora do raio de 500 m
+    saida["pop_prioridade"] = np.where(
+        saida["tipologia_id"] == 4, saida["pop_sem_acesso_total"], saida["populacao"]
+    )
+    return saida
+
+
 @st.cache_data  # lê os arquivos uma vez; as reexecuções do script reutilizam o resultado
 def carregar_dados():
     df = pd.read_csv(config.DATA_DIR / "bairros_indicadores.csv", encoding="utf-8-sig")
     df["CD_BAIRRO"] = df["CD_BAIRRO"].map(normalizar_codigo)
+    df["NM_BAIRRO"] = df["NM_BAIRRO"].replace(config.NOMES_CORRIGIDOS)
+
+    geojson = _ler_json("bairros_indicadores.geojson")
+    zonas_geo = {
+        normalizar_codigo(f["properties"].get("CD_BAIRRO", "")): f["properties"].get("NM_SUBDIST")
+        for f in geojson["features"]
+        if f["properties"].get("NM_SUBDIST")
+    }
+    df["zona"] = df["CD_BAIRRO"].map(lambda c: zonas_geo.get(c) or config.MAPA_ZONAS.get(c, "—"))
+    df["pct_sem_acesso"] = 100.0 - df["pct_acesso_total"]
 
     # Textos formatados uma única vez, usados em tooltips e tabelas
     df["classe_verde"] = df["ndvi_media"].map(classificar_verde)
@@ -80,10 +121,12 @@ def carregar_dados():
     df["texto_renda"] = df["renda_media"].map(
         lambda v: f"R$ {fmt_br(v, 0)}" if pd.notna(v) else "não divulgada pelo IBGE")
     df["texto_pop"] = df["populacao"].map(lambda v: f"{fmt_br(v, 0)} moradores")
+    df = classificar_tipologia(df)
 
-    geojson = _ler_json("bairros_indicadores.geojson")
+    # Sincroniza nomes corrigidos e atributos enriquecidos com o GeoJSON em memória
     textos = df.set_index("CD_BAIRRO")[
-        ["texto_calor", "texto_verde", "texto_acesso"]].to_dict(orient="index")
+        ["NM_BAIRRO", "zona", "texto_calor", "texto_verde", "texto_acesso", "tipologia_curta"]
+    ].to_dict(orient="index")
     for feicao in geojson["features"]:
         props = feicao["properties"]
         props["CD_BAIRRO"] = normalizar_codigo(props["CD_BAIRRO"])
@@ -91,7 +134,6 @@ def carregar_dados():
 
     existe_meta = (config.DATA_DIR / "rasters_bounds.json").exists()
     meta = _ler_json("rasters_bounds.json") if existe_meta else {}
-    # Sem valor reserva: se faltar arquivo, o app acusa o erro em vez de exibir número fixo
     camadas = {
         "parques": _ler_json("parques_ativos_teresina.geojson"),
         "pracas": _ler_json("pracas_teresina_limpas.geojson"),
@@ -103,17 +145,3 @@ def carregar_dados():
 def media_ponderada(df: pd.DataFrame, coluna: str) -> float:
     validos = df.dropna(subset=[coluna])
     return float(np.average(validos[coluna], weights=validos["populacao"]))
-
-
-def calcular_prioridade(df: pd.DataFrame, pesos: dict) -> pd.DataFrame:
-    """Nota de 0 a 100 e posição de cada bairro, em relação à base recebida."""
-    soma = pd.Series(0.0, index=df.index)
-    total = pd.Series(0.0, index=df.index)
-    for coluna, peso in pesos.items():
-        soma += df[coluna].fillna(0) * peso
-        # Renormaliza por bairro: indicador ausente (ex.: renda) não conta como zero
-        total += df[coluna].notna() * peso
-    saida = df.copy()
-    saida["nota"] = (soma / total.replace(0, np.nan) * 100).round(1)
-    saida["posicao"] = saida["nota"].rank(ascending=False, method="min")
-    return saida.sort_values("nota", ascending=False)
