@@ -1,0 +1,37 @@
+{
+  "bounds_folium": [
+    [
+      -5.214237699999949,
+      -42.86320059999998
+    ],
+    [
+      -4.956783199999967,
+      -42.69485249999997
+    ]
+  ],
+  "lon_min": -42.86320059999998,
+  "lon_max": -42.69485249999997,
+  "lat_min": -5.214237699999949,
+  "lat_max": -4.956783199999967,
+  "media_lst_toa_c": 28.71,
+  "media_lst_l2_c": 39.19,
+  "vmin_anomalia_c": -5,
+  "vmax_anomalia_c": 5,
+  "palette_anomalia": [
+    "#313695",
+    "#74add1",
+    "#fee090",
+    "#f46d43",
+    "#a50026"
+  ],
+  "vmin_ndvi": 0.0,
+  "vmax_ndvi": 0.7,
+  "palette_ndvi": [
+    "#d73027",
+    "#fee08b",
+    "#66bd63",
+    "#006837"
+  ],
+  "periodo": "Dez–Jul (2023–2025) · 81 cenas Landsat 8/9",
+  "agua_mascarada": true
+}
