@@ -1,4 +1,4 @@
-# 🌳 Dashboard de relação entre temperatura, vegetação, presença de parques e praças e renda em Teresina-PI
+Dashboard de relação entre temperatura, vegetação, presença de parques e praças e renda em Teresina-PI
 
 Um painel interativo feito com Python e Streamlit para analisar calor, vegetação e acesso a pé a parques e praças nos **123 bairros de Teresina-PI** (788.718 moradores). O projeto cruza imagens dos satélites Landsat 8 e 9 (Google Earth Engine, dez–jul de 2023–2025) com dados de população e renda do Censo IBGE 2022.
 
@@ -97,5 +97,5 @@ Para rodar o painel na sua máquina, siga estes passos:
 
 ## 🍿 Vídeo
 
+https://github.com/user-attachments/assets/4a9845fd-13ef-4400-85cf-2766324b8767
 
-[EM BREVE: video]
