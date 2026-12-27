@@ -52,7 +52,7 @@ def main() -> None:
         selecionados = st.multiselect(
             "Filtrar bairro",
             options=sorted(df["NM_BAIRRO"].unique()),
-            placeholder="Todos os 123 bairros",
+            placeholder="Todos os bairros",
             key="filtro_bairros",
             disabled=eh_metodologia,
             help="Na aba Metodologia os indicadores exibem sempre o painel completo.",
