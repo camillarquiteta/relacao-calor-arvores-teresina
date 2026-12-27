@@ -1,5 +1,7 @@
 # Dashboard de relação entre temperatura, vegetação, presença de parques e praças e renda em Teresina-PI
 
+🔗 **[Painel ao vivo no Streamlit](https://calor-vegetacao-teresina.streamlit.app)**
+
 Um painel interativo feito com Python e Streamlit para analisar calor, vegetação e acesso a pé a parques e praças nos **123 bairros de Teresina-PI** (788.718 moradores). O projeto cruza imagens dos satélites Landsat 8 e 9 (Google Earth Engine, dez–jul de 2023–2025) com dados de população e renda do Censo IBGE 2022.
 
 Construí este projeto para aplicar análise de dados a um problema real da minha cidade. O foco principal foi trabalhar com dados públicos de fontes diferentes, validar os números com cuidado e transformar a análise em uma ferramenta fácil de explorar. Importante: o satélite mede a **temperatura da superfície pela manhã (~10h)** — como telhados, asfalto e áreas verdes — e não a temperatura do ar medida na sombra.
